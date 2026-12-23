@@ -1,0 +1,20 @@
+{
+  "titulo": "E se seu MUNDO fosse APAGADO hoje?",
+  "descricao": "Você tem até o sol cair para se despedir.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "Aviso: o seu mundo do Minecraft vai ser *apagado* hoje.", "lugar": "vila", "camera": "perto:o1>geral", "atores": ["heroi -1.6,0 treme g50"], "objetos": ["placa .8,0 \"ESTE MUNDO|SERÁ APAGADO\""], "coracoes": 10},
+    {"fala": "Você tem até o sol cair. O que você *faz*?", "lugar": "vila", "camera": "perto", "atores": ["heroi 0,0"], "efeitos": ["tarde"], "coracoes": 10},
+    {"fala": "Primeiro, você volta na sua *primeira* casa.", "lugar": "campo", "camera": "costas", "atores": ["heroi 0,2 anda >0,0"], "objetos": ["casa 0,-4"], "efeitos": ["tarde"]},
+    {"fala": "É feia. É torta. É de *terra*. Você sorri.", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0"], "objetos": ["bloco -2,-1.6 #8a6040", "bloco -1,-1.6 #8a6040", "bloco 1,-1.6 #8a6040", "bloco 2,-1.6 #8a6040", "bloco -2,-1.6 h1 #8a6040", "bloco 1,-1.6 h1 #8a6040"], "efeitos": ["tarde"]},
+    {"fala": "Solta todos os *bichos*.", "lugar": "campo", "camera": "geral", "atores": ["heroi -2,.4 acena g50", "vaca 0,0 corre >2,2", "porco .4,-1 corre >3,0", "galinha 0,1 corre >2.4,3"], "objetos": ["vidro -.8,0 quebra @.15"], "efeitos": ["tarde"]},
+    {"fala": "Dá o seu último *diamante* para um aldeão.", "lugar": "vila", "camera": "geral>perto:2", "atores": ["heroi -1.1,.2 aponta g70", "aldeao 1.1,0 g-70 pula"], "objetos": ["diamante 0,.3 e.5 h1"], "efeitos": ["tarde"]},
+    {"fala": "E ele fala *hmm*. Mas foi um hmm diferente.", "lugar": "vila", "camera": "perto", "atores": ["aldeao 0,0"], "efeitos": ["tarde"]},
+    {"fala": "Aí você senta com o Creeper. Ele não *pisca*.", "lugar": "campo", "camera": "geral>costas", "atores": ["heroi -.7,0 senta", "creeper .8,0"], "efeitos": ["tarde", "vagalumes"], "coracoes": 10},
+    {"fala": "O sol cai. E tudo fica *branco*.", "lugar": "campo", "camera": "costas", "atores": ["heroi -.7,0 senta g180", "creeper .8,0 g180"], "efeitos": ["tarde", "branco"], "coracoes": 10},
+    {"fala": "Mundo novo. Árvore. Sol. *Nada* seu.", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0"], "objetos": ["arvore -3,-2"], "coracoes": 10, "texto": "DIA 1"},
+    {"fala": "Mas tem uma *flor*, bem na sua frente.", "lugar": "campo", "camera": "geral>perto:2", "atores": ["heroi -.9,.2 g60", "creeper 1.4,-.6 g-50"], "objetos": ["flor .4,.4"], "coracoes": 10},
+    {"fala": "Qual foi a *primeira* coisa que você construiu?", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0 acena"], "coracoes": 10}
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "titulo": "E se seu avatar VIVESSE quando você sai do Roblox?",
+  "descricao": "Ele se arruma todo dia, e espera você voltar.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Quando você sai do Roblox, seu avatar *continua* lá.", "lugar": "quarto", "camera": "perto:o1>perto:1", "atores": ["bacon -1.4,0 serio g30"], "objetos": ["tela 1.2,-1.2 e.75 \"SAIR DO JOGO?\""]},
+    {"fala": "Eu sou um deles. Meu nome é *Bacon*.", "lugar": "quarto", "camera": "medio>perto", "atores": ["bacon 0,0 acena"]},
+    {"fala": "Quando o dono desliga, a gente se encontra e *reclama*.", "lugar": "parque", "camera": "geral", "atores": ["bacon -1.8,0 feliz g40", "bia 0,-.6 feliz", "noob 1.8,0 feliz g-40"]},
+    {"fala": "O meu fica pulando sem *motivo*!", "lugar": "parque", "camera": "medio>perto", "atores": ["noob 0,0 pula bravo"]},
+    {"fala": "A minha me faz dançar por *três horas*!", "lugar": "parque", "camera": "medio>baixo", "atores": ["bia 0,0 danca bravo"]},
+    {"fala": "Todo mundo ri. Menos o *Léo*.", "lugar": "parque", "camera": "geral>perto:3", "atores": ["bia -2,-.2 feliz", "noob -.9,-.6 feliz", "leo 2,.4 triste g40"], "efeitos": ["tarde"]},
+    {"fala": "O dono do Léo não entra há *três anos*.", "lugar": "rua", "camera": "perto>geral", "atores": ["leo 0,0 triste"], "efeitos": ["chuva"]},
+    {"fala": "Mesmo assim, todo dia ele se arruma, e *espera*.", "lugar": "rua", "camera": "costas>perto", "atores": ["leo 0,0 serio g180"], "objetos": ["porta 0,-2.4"], "efeitos": ["tarde"]},
+    {"fala": "Eu nunca tive coragem de dizer nada.", "lugar": "rua", "camera": "ombro>perto:1", "atores": ["bacon -1.1,.8 triste g60", "leo .9,-.4 feliz g60"], "efeitos": ["noite"]},
+    {"fala": "Até que *hoje*, a tela dele acendeu.", "lugar": "quarto", "camera": "perto:o1>perto:1", "atores": ["leo -1.2,0 susto g50"], "objetos": ["tela 1,-1 e.75 \"CONECTANDO...\" surge"], "efeitos": ["noite"]},
+    {"fala": "*Ele voltou*.", "lugar": "quarto", "camera": "perto", "atores": ["leo 0,0 choro comemora"], "efeitos": ["confete"]},
+    {"fala": "Há quanto tempo você não entra na sua *primeira* conta?", "lugar": "rua", "camera": "geral>perto", "atores": ["leo 0,0 acena feliz"], "objetos": ["porta 0,-2.4"]}
+  ]
+}

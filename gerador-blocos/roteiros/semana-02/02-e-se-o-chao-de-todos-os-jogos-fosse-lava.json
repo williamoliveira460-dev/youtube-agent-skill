@@ -1,0 +1,20 @@
+{
+  "titulo": "E se o CHÃO de todos os jogos fosse LAVA?",
+  "descricao": "Você nunca mais pode encostar no chão. Nem para ir à escola.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Aviso no Roblox: em dez segundos, todo chão vira *lava*.", "lugar": "rua", "camera": "perto:o1>perto:1", "atores": ["leo -1,0 susto g40"], "objetos": ["tela 1.2,-1 \"O CHÃO É LAVA\" "], "contador": [10, 0, ""]},
+    {"fala": "Eu subi na primeira coisa que *vi*.", "lugar": "rua", "camera": "geral>perto", "atores": ["leo 0,0 treme susto h1"], "objetos": ["bloco 0,0 #ffd23f"], "efeitos": ["chaolava"]},
+    {"fala": "O Rico comprou um *castelo*. Achou que era esperto.", "lugar": "rua", "camera": "geral>perto", "atores": ["rico 0,-.1 sorrisao senta h1.35"], "objetos": ["cadeira 0,-.2"], "efeitos": ["chaolava"]},
+    {"fala": "A Bia ficou presa em cima de uma *placa*.", "lugar": "rua", "camera": "baixo", "atores": ["bia 0,0 choro h2.5"], "objetos": ["placa 0,0 \"PARE\""], "efeitos": ["chaolava"]},
+    {"fala": "Para ir à escola, só pulando de *mesa* em mesa.", "lugar": "sala", "camera": "geral", "atores": ["aluno 0,0 pula susto h.95"], "objetos": ["mesa -1.8,0", "mesa 0,0", "mesa 1.8,0"], "efeitos": ["chaolava"]},
+    {"fala": "No terceiro dia, acabou a *comida*.", "lugar": "quarto", "camera": "perto", "atores": ["leo 0,0 triste"], "texto": "DIA 3"},
+    {"fala": "A comida estava lá embaixo. No *chão*.", "lugar": "quarto", "camera": "geral>perto:o1", "atores": ["leo -1.6,-.4 susto g50 h1"], "objetos": ["bolo .8,.6", "bloco -1.6,-.4 #e8434f"]},
+    {"fala": "Aí o noob, que nunca lê aviso, veio *andando*.", "lugar": "rua", "camera": "geral>perto", "atores": ["noob -2.4,0 anda feliz >1.4,.6"]},
+    {"fala": "No chão. *Normal*. Comendo bolo.", "lugar": "rua", "camera": "geral>perto", "atores": ["noob 0,0 feliz"], "objetos": ["bolo 1,.4"]},
+    {"fala": "O aviso era de *ontem*. Tinha durado um minuto.", "lugar": "rua", "camera": "geral>perto:1", "atores": ["leo -1,0 susto h1", "noob 1,0 feliz"], "objetos": ["bloco -1,0 #ffd23f"]},
+    {"fala": "Três dias. Em cima de um *bloco*.", "lugar": "rua", "camera": "perto", "atores": ["leo 0,0 bravo h1"], "objetos": ["bloco 0,0 #ffd23f"]},
+    {"fala": "Quanto tempo *você* ficaria lá em cima?", "lugar": "rua", "camera": "geral", "atores": ["leo 0,0 desconfiado h1"], "objetos": ["bloco 0,0 #ffd23f"], "efeitos": ["tarde"]}
+  ]
+}

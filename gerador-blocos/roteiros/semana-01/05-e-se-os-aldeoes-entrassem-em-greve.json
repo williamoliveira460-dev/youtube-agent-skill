@@ -1,0 +1,19 @@
+{
+  "titulo": "E se os ALDEÕES entrassem em greve?",
+  "descricao": "Eles lembram de tudo o que você construiu embaixo da casa.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se os aldeões entrassem em *greve*?", "lugar": "vila", "camera": "geral>perto:2", "atores": ["aldeao -1.6,0", "aldeao 0,-.4", "aldeao 1.6,0"], "objetos": ["placa 0,-2.2 h1.1 \"GREVE!\""]},
+    {"fala": "Você chega com vinte trigos, e ele fala: *hmm*. Não.", "lugar": "vila", "camera": "ombro>perto:2", "atores": ["heroi -1.1,.6 g70", "aldeao .9,-.2 g-60"]},
+    {"fala": "Ninguém planta. Ninguém troca. Ninguém te *olha*.", "lugar": "vila", "camera": "geral>alto", "atores": ["heroi 0,1", "aldeao -2,-1 g180", "aldeao 2,-1 g180"]},
+    {"fala": "E eles têm uma *lista*.", "lugar": "vila", "camera": "geral>perto:o1", "atores": ["aldeao -1.2,0"], "objetos": ["placa 1.2,-.2 \"CAMA PRÓPRIA|PORTA FECHADA|NADA DE BURACO\""]},
+    {"fala": "Nada de buraco? Aí você *lembra*.", "lugar": "vila", "camera": "perto", "atores": ["heroi 0,0 treme"], "coracoes": 10},
+    {"fala": "Lembra do que você construiu *embaixo* da sua casa.", "lugar": "caverna", "camera": "geral>alto", "atores": ["aldeao -2,-1", "aldeao 0,-1", "aldeao 2,-1", "aldeao -1,.6", "aldeao 1,.6"], "objetos": ["vidro -3,0", "vidro 3,0"]},
+    {"fala": "O Golem de Ferro lembrou *também*.", "lugar": "vila", "camera": "perto", "atores": ["golem 0,0"], "efeitos": ["tarde"]},
+    {"fala": "Adivinha de que lado ele está na greve.", "lugar": "vila", "camera": "geral>baixo:2", "atores": ["heroi 1.2,1.4 corre >3,3.4", "golem -1.6,-1 anda >1,1"], "coracoes": [10, 6], "efeitos": ["tarde"]},
+    {"fala": "Um tapa. *Só um*.", "lugar": "vila", "camera": "geral", "atores": ["heroi 0,0 dano @.2", "golem -1.8,-.4 soca g80"], "coracoes": [6, 1], "efeitos": ["tarde"]},
+    {"fala": "Então você quebra o vidro, e *solta* todo mundo.", "lugar": "caverna", "camera": "geral", "atores": ["heroi 0,1 soca g180", "aldeao -1.6,-1 pula", "aldeao 1.6,-1 pula"], "objetos": ["vidro 0,-.4 quebra @.4"]},
+    {"fala": "E aí? Você já *prendeu* um aldeão?", "lugar": "vila", "camera": "geral>perto:2", "atores": ["heroi -1,0 g30", "aldeao 1,0 g-30"], "coracoes": 1}
+  ]
+}
