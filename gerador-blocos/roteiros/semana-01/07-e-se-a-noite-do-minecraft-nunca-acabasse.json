@@ -1,0 +1,18 @@
+{
+  "titulo": "E se a NOITE do Minecraft nunca acabasse?",
+  "descricao": "A cama não funciona. E uma tocha acabou de apagar.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se a noite do Minecraft *nunca mais* acabasse?", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0"], "efeitos": ["noite"], "coracoes": 10},
+    {"fala": "Você deita na cama. *Nada* acontece.", "lugar": "campo", "camera": "alto>perto", "atores": ["heroi 0,.6 deita h.5"], "objetos": ["cama 0,-.2"], "efeitos": ["noite"], "coracoes": 10},
+    {"fala": "Sem sol, nenhum zumbi *queima*. Eles só se juntam.", "lugar": "campo", "camera": "geral>baixo:2", "atores": ["heroi 0,1.6 treme", "zumbi -2.2,-1.6 anda", "zumbi 0,-2 anda", "zumbi 2.2,-1.6 anda"], "efeitos": ["noite"], "coracoes": [10, 6]},
+    {"fala": "Três dias sem dormir, e chegam os *Phantoms*.", "lugar": "campo", "camera": "baixo>geral", "atores": ["heroi 0,1", "phantom -1.6,-1 h3.2", "phantom 1.8,-1.6 h3.8"], "efeitos": ["noite"], "coracoes": [6, 3]},
+    {"fala": "Então você foge para *baixo* da terra.", "lugar": "caverna", "camera": "geral>costas", "atores": ["heroi 0,1 corre >0,-2"], "objetos": ["tocha 1.4,-.6"], "coracoes": 3},
+    {"fala": "Planta com a luz das tochas, e *funciona*.", "lugar": "base", "camera": "geral>medio", "atores": ["heroi 0,0 pula"], "objetos": ["tocha -1.4,.2", "tocha 1.4,.2"], "coracoes": [3, 10]},
+    {"fala": "Cem dias depois, tem uma *cidade* lá embaixo.", "lugar": "base", "camera": "geral", "atores": ["heroi 0,0 comemora", "aldeao -1.9,-.4", "aldeao 1.9,-.4"], "texto": "DIA 100"},
+    {"fala": "Aí uma tocha *apaga*.", "lugar": "base", "camera": "perto:o1", "atores": ["heroi -1,0 g60"], "objetos": ["tocha .8,0 some @.5"]},
+    {"fala": "E tocha não apaga *sozinha*.", "lugar": "caverna", "camera": "perto", "atores": ["heroi 0,0 treme"], "coracoes": 10},
+    {"fala": "Alguém *quer* que a noite continue.", "lugar": "caverna", "camera": "geral>perto:2", "atores": ["heroi 0,1 treme", "sombra 0,-3"], "efeitos": ["preto"], "coracoes": 10}
+  ]
+}

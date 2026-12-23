@@ -1,0 +1,20 @@
+{
+  "titulo": "E se o servidor tivesse só VOCÊ... e mais ALGUÉM?",
+  "descricao": "O placar dizia dois jogadores.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Entrei num servidor vazio. Só que o placar dizia *dois*.", "lugar": "rua", "camera": "geral>perto", "atores": ["bia 0,0 desconfiado"], "efeitos": ["tarde"], "texto": "JOGADORES: 2"},
+    {"fala": "Eu procurei na *escola*. Ninguém.", "lugar": "escola", "camera": "costas>perto", "atores": ["bia 0,1.4 anda serio >0,-1"], "efeitos": ["tarde"]},
+    {"fala": "Procurei no *parque*. Ninguém.", "lugar": "parque", "camera": "geral>costas", "atores": ["bia 0,0 desconfiado"], "efeitos": ["noite"]},
+    {"fala": "Mas as portas que eu *fechei*... estavam abertas.", "lugar": "corredor", "camera": "costas", "atores": ["bia 0,2 susto g180"], "objetos": ["porta 0,-2.4 #111111"], "efeitos": ["noite"]},
+    {"fala": "Escrevi no chat: tem *alguém* aí?", "lugar": "quarto", "camera": "perto:o1>perto:1", "atores": ["bia -1.2,0 susto g50"], "objetos": ["tela 1,-1 e.75 \"TEM ALGUÉM AÍ?\""], "efeitos": ["noite"]},
+    {"fala": "E alguém respondeu: *atrás de você*.", "lugar": "quarto", "camera": "perto:o1>perto:1", "atores": ["bia -1.2,0 susto treme g50"], "objetos": ["tela 1,-1 e.75 \"ATRÁS DE VOCÊ\" #111111"], "efeitos": ["noite"]},
+    {"fala": "Eu virei bem *devagar*...", "lugar": "corredor", "camera": "geral>perto:1", "atores": ["bia 0,1 susto treme", "noob 0,-2.6 serio"], "efeitos": ["noite"]},
+    {"fala": "Era um *noob*. Tremendo mais do que eu.", "lugar": "corredor", "camera": "perto:2>geral", "atores": ["bia -.9,.6 susto g150", "noob .6,-.6 choro treme g-30"], "efeitos": ["noite"]},
+    {"fala": "Ele estava ali fazia dias, com *medo* de mim.", "lugar": "corredor", "camera": "ombro>perto:2", "atores": ["bia -.8,.8 triste g150", "noob .5,-.6 choro g-30"], "efeitos": ["noite"]},
+    {"fala": "A gente riu até *amanhecer*.", "lugar": "parque", "camera": "geral", "atores": ["bia -1,0 feliz pula g40", "noob 1,0 feliz pula g-40"]},
+    {"fala": "Aí eu olhei para o placar de *novo*.", "lugar": "parque", "camera": "perto", "atores": ["bia 0,0 feliz"]},
+    {"fala": "Jogadores: *três*.", "lugar": "parque", "camera": "geral>perto:3", "atores": ["bia -1.4,.8 susto", "noob 1.4,.8 susto", "dino 0,-2.2 serio"], "efeitos": ["tarde"], "texto": "JOGADORES: 3"}
+  ]
+}

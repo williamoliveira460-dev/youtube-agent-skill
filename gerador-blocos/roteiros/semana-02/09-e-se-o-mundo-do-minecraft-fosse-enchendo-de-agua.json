@@ -1,0 +1,18 @@
+{
+  "titulo": "E se o mundo do Minecraft fosse ENCHENDO de água?",
+  "descricao": "Um bloco por dia. Quantos dias você aguenta?",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se a água subisse *um bloco* por dia no Minecraft?", "lugar": "vila", "camera": "geral>perto", "atores": ["heroi 0,0"], "efeitos": ["agua"], "texto": "DIA 1", "coracoes": 10},
+    {"fala": "No primeiro dia, você só molha o *pé*.", "lugar": "vila", "camera": "geral>baixo", "atores": ["heroi 0,0 pula"], "efeitos": ["agua"], "coracoes": 10},
+    {"fala": "No segundo, a sua cama está *boiando*.", "lugar": "vila", "camera": "geral>medio:o1", "atores": ["heroi -1.6,0 treme g60 h.4"], "objetos": ["cama .8,0 h.5 flutua"], "efeitos": ["agua"], "texto": "DIA 2"},
+    {"fala": "Os aldeões sobem no *telhado*.", "lugar": "vila", "camera": "geral", "atores": ["aldeao -1.2,-2 h5.2 treme", "aldeao 1.2,-2 h5.2 treme"], "objetos": ["casa 0,-2.4"], "efeitos": ["agua", "chuva"], "texto": "DIA 5"},
+    {"fala": "Você junta tudo o que tem, e faz um *barco*.", "lugar": "vila", "camera": "geral>medio", "atores": ["heroi 0,0 soca h1"], "objetos": ["bloco -1,0 #a87a45 h.2", "bloco 0,0 #a87a45 h.2", "bloco 1,0 #a87a45 h.2"], "efeitos": ["agua"], "coracoes": 8},
+    {"fala": "Leva a vaca, o porco, e uma galinha *mal-humorada*.", "lugar": "campo", "camera": "geral>perto:4", "atores": ["heroi -1.6,0 h1", "vaca 0,-.6 h1", "porco 1.4,-.2 h1", "galinha .7,.6 h1"], "objetos": ["bloco -1.6,0 #a87a45", "bloco -.6,-.4 #a87a45", "bloco .4,-.4 #a87a45", "bloco 1.4,-.2 #a87a45", "bloco .7,.6 #a87a45"], "efeitos": ["agua"]},
+    {"fala": "No dia cinquenta, não tem mais *mundo*. Só mar.", "lugar": "campo", "camera": "alto>perto", "atores": ["heroi 0,0 senta h1"], "objetos": ["bloco 0,0 #a87a45", "bloco 1,0 #a87a45", "bloco -1,0 #a87a45"], "efeitos": ["agua", "tarde"], "texto": "DIA 50", "coracoes": 4},
+    {"fala": "Aí alguma coisa enorme passa por *baixo*.", "lugar": "campo", "camera": "baixo", "atores": ["heroi 0,0 treme h1"], "objetos": ["bloco 0,0 #a87a45", "bloco 1,0 #a87a45", "bloco -1,0 #a87a45"], "efeitos": ["agua", "noite", "terremoto"], "coracoes": 4},
+    {"fala": "Você olha para a água. E a água *olha* de volta.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0 treme h1"], "efeitos": ["agua", "noite"], "coracoes": [4, 1]},
+    {"fala": "Você *mergulha*, ou espera?", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,0 h1"], "objetos": ["bloco 0,0 #a87a45", "interroga 0,0 h3.4"], "efeitos": ["agua", "noite"], "coracoes": 1}
+  ]
+}

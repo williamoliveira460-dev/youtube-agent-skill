@@ -1,0 +1,19 @@
+{
+  "titulo": "E se o CREEPER só quisesse um abraço?",
+  "descricao": "Ele não quer te explodir. Ele só fica feliz demais.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se o Creeper só quisesse um *abraço*?", "lugar": "vila", "camera": "geral>perto:1", "atores": ["creeper .8,0 g-60", "heroi -1.2,0 g60 treme"], "objetos": ["flor 0,.7"]},
+    {"fala": "Ele te segue porque gosta de você.", "lugar": "campo", "camera": "lateral>perto:2", "atores": ["heroi 2.4,0 corre >4.4,0", "creeper -.6,0 anda >1.6,0"], "coracoes": 10},
+    {"fala": "Só que, quando fica *feliz*, ele começa a piscar.", "lugar": "campo", "camera": "medio", "atores": ["creeper 0,0 pisca"]},
+    {"fala": "E você sabe como isso *termina*.", "lugar": "campo", "camera": "geral", "atores": ["creeper 0,0 quebra @.25", "heroi 2,.4 dano @.3"], "efeitos": ["explosao"], "coracoes": [10, 4]},
+    {"fala": "Então você faz um muro de vidro, e vocês viram *vizinhos*.", "lugar": "vila", "camera": "geral>medio:1", "atores": ["heroi -1.8,0 acena g60", "creeper 1.8,0 g-60"], "objetos": ["vidro 0,0 surge"]},
+    {"fala": "Até que, numa noite, os zumbis *cercam* a sua casa.", "lugar": "vila", "camera": "geral>perto:1", "atores": ["heroi 0,-1.5 treme", "zumbi -2,1 anda g160", "zumbi 2,1.2 anda g200", "zumbi 0,2.6 anda g180"], "efeitos": ["noite"], "coracoes": [4, 1]},
+    {"fala": "O Creeper olha para você. E *quebra* o vidro.", "lugar": "vila", "camera": "perto>geral", "atores": ["creeper 0,0"], "objetos": ["vidro 1,0 quebra @.6"], "efeitos": ["noite"]},
+    {"fala": "Ele corre na direção de *todos* eles.", "lugar": "vila", "camera": "geral", "atores": ["creeper -3,0 corre >1,0", "zumbi 2,0 treme g-90", "zumbi 2.6,1.2 treme g-90", "zumbi 2.6,-1.2 treme g-90"], "efeitos": ["noite"]},
+    {"fala": "*Bum*.", "lugar": "vila", "camera": "geral", "atores": ["creeper 0,0 quebra @.25"], "efeitos": ["noite", "explosao"]},
+    {"fala": "De manhã, só sobrou uma *flor*.", "lugar": "vila", "camera": "medio>perto:o1", "atores": ["heroi -1,-.4 g70"], "objetos": ["flor .5,.5"]},
+    {"fala": "E alguém bateu na sua *porta*.", "lugar": "vila", "camera": "costas>perto:2", "atores": ["heroi 0,1.2 g180", "creeper 0,-1.4"], "objetos": ["flor .9,-1"]}
+  ]
+}
