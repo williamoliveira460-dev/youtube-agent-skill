@@ -1,0 +1,16 @@
+{
+  "titulo": "Como Enganar uma Serpente de 8 CABEÇAS",
+  "descricao": "O mito japonês de Susanoo e Yamata no Orochi.",
+  "hashtags": ["mitologia", "japao", "lendas"],
+  "jogo": "animeverso",
+  "cenas": [
+    { "fala": "Essa serpente tinha *oito cabeças*, e um deus venceu todas sem lutar de frente.", "lugar": "japao", "camera": "geral", "atores": ["orochiolhos 0,-1"], "efeitos": ["noite"], "texto": "8 CABEÇAS|1 PLANO" },
+    { "fala": "No Japão, chamavam ela de *Yamata no Orochi*. Ela era do tamanho de oito vales.", "lugar": "aldeia", "camera": "geral:1", "atores": ["aldeao -.5,.6 g170 treme", "aldea .5,.7 g190 treme", "orochi -3.1,-17 e1.95"], "efeitos": ["noite"] },
+    { "fala": "Todo ano, ela devorava uma filha da mesma família. Só restava *uma*.", "lugar": "aldeia", "camera": "geral>perto:1", "atores": ["princesa 0,.4 triste", "aldeao -.95,0 g25 chora triste", "aldea .95,0 g-25 chora triste"], "efeitos": ["noite"] },
+    { "fala": "Aí chegou *Susanoo*, o deus da tempestade, expulso do céu. E ele não puxou a espada. Ele pediu *bebida*.", "lugar": "tempestade", "camera": "baixo>medio", "atores": ["susanoo 0,0 desconfiado"], "efeitos": ["noite", "chuva"] },
+    { "fala": "Oito portões, oito barris de saquê. Cada cabeça achou o seu, bebeu tudo e *dormiu*.", "lugar": "japao", "camera": "geral>alto:1", "atores": ["orochibebe 0,-1.5"], "efeitos": ["noite"] },
+    { "fala": "Só então ele *atacou*. Mas, na cauda, a lâmina dele bateu em algo e *lascou*.", "lugar": "japao", "camera": "geral:1>medio:o1", "atores": ["susanoogolpe 0,9 e1.35"], "objetos": ["caudagolpe 0,0"], "efeitos": ["noite"] },
+    { "fala": "Tinha outra espada lá dentro: a *Kusanagi*. Até hoje, ela é um dos três tesouros imperiais do Japão.", "lugar": "japao", "camera": "medio:o1", "objetos": ["kusanagi 0,0"], "efeitos": ["noite"] },
+    { "fala": "Página *um* recuperada. Faltam *seis*.", "lugar": "nave", "camera": "medio:o1>geral", "atores": ["kai -1.2,-.2 g25 aponta feliz", "nix 1.45,.3 g-25 feliz"], "objetos": ["atlas .3,0 h.45"] }
+  ]
+}
