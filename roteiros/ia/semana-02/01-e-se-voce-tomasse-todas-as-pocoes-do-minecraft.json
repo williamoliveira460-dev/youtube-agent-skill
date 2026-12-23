@@ -1,0 +1,16 @@
+{
+  "tema": "E se você tomasse todas as poções do Minecraft?",
+  "titulo": "E se você tomasse todas as poções do Minecraft?",
+  "descricao": "Uma por uma já é estranho. Todas juntas, então...",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se você tomasse todas as poções do Minecraft?", "efeitos": ["perseguicao"], "camera": "frente" },
+    { "fala": "Poção de velocidade. A polícia fica para trás.", "efeitos": ["turbo", "sem_policia"], "camera": "lateral" },
+    { "fala": "Uma poção errada, e você encolhe.", "efeitos": ["miniatura"], "camera": "baixo" },
+    { "fala": "Outra, e você vira um gigante.", "efeitos": ["gigante", "multidao"], "camera": "alto" },
+    { "fala": "Queda lenta? Você nem toca mais o chão.", "efeitos": ["sem_gravidade"], "camera": "orbita" },
+    { "fala": "Aí o efeito de todas acaba junto.", "efeitos": ["terremoto", "policia_total"], "camera": "baixo" },
+    { "fala": "Você está pequeno, lento, e cercado.", "efeitos": ["miniatura", "policia_total", "lento"], "camera": "frente" },
+    { "fala": "Qual poção você tomaria na vida real?", "efeitos": ["turbo"], "camera": "atras" }
+  ]
+}

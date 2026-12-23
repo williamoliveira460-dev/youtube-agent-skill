@@ -1,0 +1,16 @@
+{
+  "tema": "E se cada segundo fosse um dia no Minecraft?",
+  "titulo": "E se cada segundo fosse um dia no Minecraft?",
+  "descricao": "Pisque e perca uma semana.",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se cada segundo fosse um dia no Minecraft?", "efeitos": ["perseguicao"], "camera": "frente" },
+    { "fala": "Anoitece.", "efeitos": ["noite"], "camera": "lateral" },
+    { "fala": "Amanhece.", "efeitos": ["perseguicao"], "camera": "atras" },
+    { "fala": "Você pisca, e já é inverno.", "efeitos": ["neve"], "camera": "orbita" },
+    { "fala": "Pisca de novo, e a cidade alagou.", "efeitos": ["enchente"], "camera": "alto" },
+    { "fala": "As pessoas passam por você como um borrão.", "efeitos": ["multidao", "turbo"], "camera": "lateral" },
+    { "fala": "Dois minutos depois, passaram quatro meses.", "efeitos": ["noite", "turbo"], "camera": "baixo" },
+    { "fala": "O que você faria antes que o tempo acabasse?", "efeitos": ["sem_policia", "lento"], "camera": "frente" }
+  ]
+}

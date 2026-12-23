@@ -1,0 +1,16 @@
+{
+  "tema": "E se você crescesse a cada fuga no Roblox?",
+  "titulo": "E se você crescesse a cada fuga no Roblox?",
+  "descricao": "Você começa minúsculo. Ninguém imagina o final.",
+  "hashtags": ["ese", "shorts", "roblox", "animacao3d"],
+  "cenas": [
+    { "fala": "E se você crescesse a cada fuga no Roblox?", "efeitos": ["miniatura"], "camera": "baixo" },
+    { "fala": "Você começa minúsculo. A polícia nem te enxerga.", "efeitos": ["miniatura", "policia_total"], "camera": "frente" },
+    { "fala": "Primeira fuga: você volta ao tamanho normal.", "efeitos": ["turbo"], "camera": "lateral" },
+    { "fala": "Segunda fuga: agora eles é que têm medo.", "efeitos": ["gigante"], "camera": "baixo" },
+    { "fala": "O chão treme quando você passa.", "efeitos": ["gigante", "terremoto"], "camera": "alto" },
+    { "fala": "A cidade inteira sai para ver o gigante.", "efeitos": ["gigante", "multidao", "lento"], "camera": "orbita" },
+    { "fala": "Mas um gigante não tem onde se esconder.", "efeitos": ["gigante", "policia_total", "noite"], "camera": "atras" },
+    { "fala": "Você preferia ser pequeno ou gigante?", "efeitos": ["gigante", "policia_total"], "camera": "frente" }
+  ]
+}

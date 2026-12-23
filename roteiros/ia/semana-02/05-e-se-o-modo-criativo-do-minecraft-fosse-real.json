@@ -1,0 +1,16 @@
+{
+  "tema": "E se o modo criativo do Minecraft fosse real?",
+  "titulo": "E se o modo criativo do Minecraft fosse real?",
+  "descricao": "Voar, mudar o clima, apagar a polícia. E depois?",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se o modo criativo do Minecraft fosse real?", "efeitos": ["perseguicao"], "camera": "frente" },
+    { "fala": "Você tira a gravidade e sai voando.", "efeitos": ["sem_gravidade"], "camera": "orbita" },
+    { "fala": "Tira a polícia também. Tchau.", "efeitos": ["sem_gravidade", "sem_policia"], "camera": "alto" },
+    { "fala": "Escolhe a noite, a neve, o que quiser.", "efeitos": ["noite", "neve", "sem_policia"], "camera": "lateral" },
+    { "fala": "Você fica gigante, só porque pode.", "efeitos": ["gigante", "sem_policia"], "camera": "baixo" },
+    { "fala": "Uma semana depois, nada mais tem graça.", "efeitos": ["sem_policia", "lento"], "camera": "atras" },
+    { "fala": "Então você liga o modo sobrevivência.", "efeitos": ["policia_total", "turbo", "meteoros"], "camera": "frente" },
+    { "fala": "Criativo ou sobrevivência: qual é o seu?", "efeitos": ["policia_total", "turbo"], "camera": "lateral" }
+  ]
+}

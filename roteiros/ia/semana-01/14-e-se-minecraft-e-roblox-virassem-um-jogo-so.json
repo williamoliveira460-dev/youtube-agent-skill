@@ -1,0 +1,16 @@
+{
+  "tema": "E se Minecraft e Roblox virassem um jogo só?",
+  "titulo": "E se Minecraft e Roblox virassem um jogo só?",
+  "descricao": "Dois mundos, uma cidade, e as regras brigando.",
+  "hashtags": ["ese", "shorts", "minecraft", "roblox"],
+  "cenas": [
+    { "fala": "E se Minecraft e Roblox virassem um jogo só?", "efeitos": ["multidao"], "camera": "frente" },
+    { "fala": "Do Roblox, vem a perseguição.", "efeitos": ["policia_total", "turbo"], "camera": "lateral" },
+    { "fala": "Do Minecraft, vem a noite perigosa.", "efeitos": ["noite", "policia_total"], "camera": "atras" },
+    { "fala": "As regras brigam, e a gravidade some.", "efeitos": ["sem_gravidade"], "camera": "lateral" },
+    { "fala": "Depois volta tudo, com força demais.", "efeitos": ["terremoto"], "camera": "baixo" },
+    { "fala": "Começa a nevar e chover fogo ao mesmo tempo.", "efeitos": ["neve", "meteoros"], "camera": "alto" },
+    { "fala": "No fim, os dois lados param para olhar.", "efeitos": ["multidao", "parado"], "camera": "frente" },
+    { "fala": "Você é time Minecraft ou time Roblox?", "efeitos": ["multidao", "turbo"], "camera": "atras" }
+  ]
+}

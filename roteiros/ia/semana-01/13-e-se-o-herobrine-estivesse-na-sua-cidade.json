@@ -1,0 +1,16 @@
+{
+  "tema": "E se o Herobrine estivesse na sua cidade?",
+  "titulo": "E se o Herobrine estivesse na sua cidade?",
+  "descricao": "Você não vê ninguém. Esse é o problema.",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se o Herobrine estivesse na sua cidade?", "efeitos": ["sem_policia", "noite"], "camera": "atras" },
+    { "fala": "Você não vê nada. A rua está vazia.", "efeitos": ["sem_policia", "noite", "lento"], "camera": "alto" },
+    { "fala": "Aí o chão treme, bem de leve.", "efeitos": ["sem_policia", "noite", "lento", "terremoto"], "camera": "baixo" },
+    { "fala": "Seu carro para sozinho.", "efeitos": ["sem_policia", "noite", "parado"], "camera": "frente" },
+    { "fala": "Aparecem pessoas, e todas olham para trás de você.", "efeitos": ["sem_policia", "noite", "parado", "multidao"], "camera": "orbita" },
+    { "fala": "Você acelera sem olhar no espelho.", "efeitos": ["sem_policia", "noite", "turbo", "chuva"], "camera": "lateral" },
+    { "fala": "Amanhece, e não tem mais ninguém na rua.", "efeitos": ["sem_policia", "lento"], "camera": "alto" },
+    { "fala": "Você teria olhado?", "efeitos": ["sem_policia", "noite"], "camera": "frente" }
+  ]
+}

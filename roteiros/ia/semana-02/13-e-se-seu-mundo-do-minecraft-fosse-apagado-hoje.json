@@ -1,0 +1,16 @@
+{
+  "tema": "E se seu mundo do Minecraft fosse apagado hoje?",
+  "titulo": "E se seu mundo do Minecraft fosse apagado hoje?",
+  "descricao": "Você tem trinta segundos para se despedir.",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se o seu mundo do Minecraft fosse apagado hoje?", "efeitos": ["perseguicao"], "camera": "alto" },
+    { "fala": "Primeiro, a polícia some.", "efeitos": ["sem_policia"], "camera": "frente" },
+    { "fala": "Depois, o sol se apaga.", "efeitos": ["sem_policia", "noite"], "camera": "atras" },
+    { "fala": "As pessoas vão para a rua se despedir.", "efeitos": ["sem_policia", "noite", "multidao", "lento"], "camera": "orbita" },
+    { "fala": "O chão treme, e a gravidade desaparece.", "efeitos": ["sem_policia", "noite", "sem_gravidade"], "camera": "baixo" },
+    { "fala": "Só sobra você, flutuando no escuro.", "efeitos": ["sem_policia", "noite", "sem_gravidade"], "camera": "orbita" },
+    { "fala": "Então, um novo mundo é criado.", "efeitos": ["sem_policia"], "camera": "frente" },
+    { "fala": "O que você construiria primeiro?", "efeitos": ["sem_policia", "lento"], "camera": "atras" }
+  ]
+}

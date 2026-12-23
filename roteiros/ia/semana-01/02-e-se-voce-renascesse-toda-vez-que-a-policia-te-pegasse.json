@@ -1,0 +1,15 @@
+{
+  "tema": "E se você renascesse toda vez que a polícia te pegasse?",
+  "titulo": "E se você renascesse toda vez que a polícia te pegasse?",
+  "descricao": "Cada vez que você renasce, a perseguição fica pior.",
+  "hashtags": ["ese", "shorts", "roblox", "animacao3d"],
+  "cenas": [
+    { "fala": "E se você renascesse toda vez que a polícia te pegasse?", "efeitos": ["perseguicao"], "camera": "frente" },
+    { "fala": "Eles te cercam. Oof. Fim de jogo.", "efeitos": ["parado", "policia_total"], "camera": "alto" },
+    { "fala": "Você renasce na mesma rua, livre, sem ninguém.", "efeitos": ["sem_policia"], "camera": "lateral" },
+    { "fala": "Só que agora são dez viaturas.", "efeitos": ["policia_total", "turbo"], "camera": "frente" },
+    { "fala": "Oof de novo. E desta vez você volta minúsculo.", "efeitos": ["miniatura", "policia_total"], "camera": "baixo" },
+    { "fala": "A cada volta, você perde um pedaço de você.", "efeitos": ["miniatura", "noite"], "camera": "orbita" },
+    { "fala": "Quantas vezes você tentaria?", "efeitos": ["miniatura", "noite", "policia_total"], "camera": "atras" }
+  ]
+}

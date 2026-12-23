@@ -1,0 +1,15 @@
+{
+  "tema": "E se a noite do Minecraft nunca acabasse?",
+  "titulo": "E se a noite do Minecraft nunca acabasse?",
+  "descricao": "O sol se foi, e tem alguma coisa errada com essa noite.",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se a noite do Minecraft nunca mais acabasse?", "efeitos": ["noite"], "camera": "frente" },
+    { "fala": "No começo é até bonito. As janelas acendem.", "efeitos": ["noite", "sem_policia"], "camera": "orbita" },
+    { "fala": "Depois começa a chover, e a chuva não para.", "efeitos": ["noite", "chuva"], "camera": "atras" },
+    { "fala": "Sem sol, a cidade congela.", "efeitos": ["noite", "neve", "lento"], "camera": "alto" },
+    { "fala": "As pessoas saem de casa e olham para o céu.", "efeitos": ["noite", "neve", "multidao"], "camera": "orbita" },
+    { "fala": "Então o céu clareia. Mas não é o sol.", "efeitos": ["noite", "meteoros"], "camera": "frente" },
+    { "fala": "Quantas noites você aguentaria?", "efeitos": ["noite", "meteoros", "turbo"], "camera": "lateral" }
+  ]
+}

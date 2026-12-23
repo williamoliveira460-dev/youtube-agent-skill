@@ -1,0 +1,16 @@
+{
+  "tema": "E se todos os NPCs do Roblox acordassem?",
+  "titulo": "E se todos os NPCs do Roblox acordassem?",
+  "descricao": "Eles sempre estiveram lá. Agora eles sabem.",
+  "hashtags": ["ese", "shorts", "roblox", "animacao3d"],
+  "cenas": [
+    { "fala": "E se todos os NPCs do Roblox acordassem?", "efeitos": ["multidao"], "camera": "frente" },
+    { "fala": "Primeiro, eles só viram a cabeça.", "efeitos": ["multidao", "lento"], "camera": "orbita" },
+    { "fala": "Você dá a volta, e eles continuam olhando.", "efeitos": ["multidao", "lento", "sem_policia"], "camera": "lateral" },
+    { "fala": "Anoitece, e nenhum voltou para casa.", "efeitos": ["multidao", "noite", "sem_policia"], "camera": "alto" },
+    { "fala": "Você acelera. Tem mais deles na frente.", "efeitos": ["multidao", "noite", "turbo"], "camera": "atras" },
+    { "fala": "Então o carro para, e todos ficam em silêncio.", "efeitos": ["multidao", "noite", "parado", "sem_policia"], "camera": "orbita" },
+    { "fala": "Eles querem saber quem é o jogador.", "efeitos": ["multidao", "parado", "sem_policia"], "camera": "frente" },
+    { "fala": "E se o NPC for você?", "efeitos": ["multidao", "noite"], "camera": "orbita" }
+  ]
+}

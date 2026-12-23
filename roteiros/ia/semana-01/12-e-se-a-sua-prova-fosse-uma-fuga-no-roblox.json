@@ -1,0 +1,16 @@
+{
+  "tema": "E se a sua prova fosse uma fuga no Roblox?",
+  "titulo": "E se a sua prova fosse uma fuga no Roblox?",
+  "descricao": "Cada fase é uma matéria, e a última ninguém passou.",
+  "hashtags": ["ese", "shorts", "roblox", "animacao3d"],
+  "cenas": [
+    { "fala": "E se a sua prova da escola fosse uma fuga no Roblox?", "efeitos": ["perseguicao"], "camera": "frente" },
+    { "fala": "Fase um: fugir de duas viaturas. Fácil.", "efeitos": ["turbo"], "camera": "lateral" },
+    { "fala": "Fase dois: a mesma coisa, na chuva e no escuro.", "efeitos": ["chuva", "noite"], "camera": "atras" },
+    { "fala": "Fase três: a rua vira um rio.", "efeitos": ["enchente"], "camera": "orbita" },
+    { "fala": "Fase quatro: agora são dez viaturas.", "efeitos": ["policia_total", "turbo"], "camera": "alto" },
+    { "fala": "Fase final: sem gravidade nenhuma.", "efeitos": ["sem_gravidade", "policia_total"], "camera": "baixo" },
+    { "fala": "A escola inteira assiste, e você cai.", "efeitos": ["multidao", "terremoto"], "camera": "frente" },
+    { "fala": "Que nota você tiraria?", "efeitos": ["multidao", "lento"], "camera": "lateral" }
+  ]
+}

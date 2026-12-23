@@ -1,0 +1,15 @@
+{
+  "tema": "E se a gravidade do Minecraft desse defeito?",
+  "titulo": "E se a gravidade do Minecraft desse defeito?",
+  "descricao": "A gravidade liga e desliga sem avisar. Você sairia do carro?",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se a gravidade do Minecraft desse defeito?", "efeitos": ["sem_gravidade"], "camera": "frente" },
+    { "fala": "Num segundo, você flutua com a polícia inteira.", "efeitos": ["sem_gravidade", "policia_total"], "camera": "orbita" },
+    { "fala": "No outro, tudo despenca de uma vez.", "efeitos": ["terremoto"], "camera": "baixo" },
+    { "fala": "Você acelera, achando que acabou.", "efeitos": ["turbo"], "camera": "lateral" },
+    { "fala": "Mas os bancos e as caixas voltam a subir.", "efeitos": ["sem_gravidade"], "camera": "alto" },
+    { "fala": "E a próxima queda acontece no escuro.", "efeitos": ["noite", "terremoto"], "camera": "baixo" },
+    { "fala": "Você ficaria no carro ou pularia fora?", "efeitos": ["noite"], "camera": "atras" }
+  ]
+}

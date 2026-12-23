@@ -1,0 +1,16 @@
+{
+  "tema": "E se você só tivesse um coração no Minecraft?",
+  "titulo": "E se você só tivesse um coração no Minecraft?",
+  "descricao": "Um erro e acabou. Como você dirigiria?",
+  "hashtags": ["ese", "shorts", "minecraft", "animacao3d"],
+  "cenas": [
+    { "fala": "E se você só tivesse um coração no Minecraft?", "efeitos": ["perseguicao"], "camera": "baixo" },
+    { "fala": "Você dirige bem devagar, com medo de tudo.", "efeitos": ["lento", "sem_policia"], "camera": "frente" },
+    { "fala": "Uma chuvinha já parece o fim do mundo.", "efeitos": ["lento", "sem_policia", "chuva"], "camera": "lateral" },
+    { "fala": "As pessoas olham, sem entender nada.", "efeitos": ["lento", "sem_policia", "multidao"], "camera": "orbita" },
+    { "fala": "Aí a polícia aparece, e não dá para ir devagar.", "efeitos": ["policia_total"], "camera": "atras" },
+    { "fala": "Você acelera como nunca.", "efeitos": ["policia_total", "turbo"], "camera": "alto" },
+    { "fala": "E a rua começa a tremer.", "efeitos": ["policia_total", "turbo", "terremoto"], "camera": "baixo" },
+    { "fala": "Você arriscaria tudo ou se entregaria?", "efeitos": ["policia_total", "turbo", "noite"], "camera": "frente" }
+  ]
+}

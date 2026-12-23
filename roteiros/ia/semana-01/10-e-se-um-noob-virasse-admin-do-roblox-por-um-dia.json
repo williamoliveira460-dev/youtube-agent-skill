@@ -1,0 +1,16 @@
+{
+  "tema": "E se um noob virasse admin do Roblox por um dia?",
+  "titulo": "E se um noob virasse admin do Roblox por um dia?",
+  "descricao": "Ele tem todos os comandos e nenhuma noção.",
+  "hashtags": ["ese", "shorts", "roblox", "animacao3d"],
+  "cenas": [
+    { "fala": "E se um noob virasse admin do Roblox por um dia?", "efeitos": ["multidao"], "camera": "frente" },
+    { "fala": "Primeiro comando: carro gigante.", "efeitos": ["gigante", "multidao"], "camera": "baixo" },
+    { "fala": "Segundo comando: desligar a gravidade.", "efeitos": ["sem_gravidade", "policia_total"], "camera": "orbita" },
+    { "fala": "Ele liga de volta, e tudo cai.", "efeitos": ["terremoto"], "camera": "alto" },
+    { "fala": "Neve no verão? Ele aperta também.", "efeitos": ["neve", "turbo"], "camera": "lateral" },
+    { "fala": "Aí ele aperta o botão vermelho.", "efeitos": ["meteoros", "terremoto"], "camera": "frente" },
+    { "fala": "No fim do dia, o servidor ficou vazio.", "efeitos": ["sem_policia", "noite", "lento"], "camera": "atras" },
+    { "fala": "Qual comando você usaria primeiro?", "efeitos": ["sem_policia", "noite"], "camera": "orbita" }
+  ]
+}
