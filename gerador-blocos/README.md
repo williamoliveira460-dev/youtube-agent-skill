@@ -15,7 +15,7 @@ Precisa de Node 20+, Python 3.10+ e ffmpeg.
 cd gerador-blocos
 npm install
 npm install --no-save playwright && npx playwright install chromium   # pule se já tiver o Playwright
-python3 -m venv .venv && .venv/bin/pip install sherpa-onnx numpy
+python3 -m venv .venv && .venv/bin/pip install "sherpa-onnx<2" numpy
 curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-cadu-medium.tar.bz2
 tar xf vits-piper-pt_BR-cadu-medium.tar.bz2 && mv vits-piper-pt_BR-cadu-medium voz
 ```
