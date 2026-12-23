@@ -1,9 +1,10 @@
 # Gerador "E se..." em blocos
 
-Transforma um roteiro `.json` em um Short vertical com cenário 3D, personagens, narração em português, legendas, música e efeitos. Tem dois visuais:
+Transforma um roteiro `.json` em um Short vertical com cenário 3D, personagens, narração em português, legendas, música e efeitos. Tem três visuais:
 
 - **`"jogo": "roblox"`**: avatares arredondados, com expressões no rosto, em bairro, escola, quarto e obby.
 - **`"jogo": "minecraft"`**: mundo de blocos com textura quadriculada, corações de vida na tela e monstros.
+- **`"jogo": "animeverso"`**: Kai, Nix e o espaço, com traço de anime, contorno e olhos grandes. O código fica em `animeverso.mjs`.
 
 Não usa chave de API nem serviço pago.
 
@@ -66,11 +67,12 @@ O vídeo sai em `saida/NOME/`. No fim, o programa mostra o título e a descriç�
 | Lista | Opções |
 |---|---|
 | Avatares (estilo Roblox) | leo, noob, bia, bacon, rico, aluno, prof, diretor, dino, bebe, policial, vizinha |
+| Animeverso | kai, nix, gato, gatobola |
 | Personagens de blocos | heroi, steve, sombra, zumbi, esqueleto, aldeao, golem, creeper, vaca, porco, galinha, abelha, phantom, dragao, ghast |
-| Objetos | arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama |
-| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim |
-| Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano |
-| Rostos (só avatares) | feliz, triste, bravo, susto, sorrisao, choro, serio, desconfiado, dormindo, apaixonado |
+| Objetos | terra, lua, balanca, arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama |
+| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim, espaco, nave |
+| Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano, afunda e enrola (só o gato) |
+| Rostos (avatares e Animeverso) | feliz, triste, bravo, susto, sorrisao, choro, serio, desconfiado, dormindo, apaixonado, acorda (só gatos) |
 | Câmeras | geral, medio, perto, baixo, alto, cima, lateral, orbita, costas, ombro |
 | Efeitos | noite, tarde, chuva, neve, lava, terremoto, explosao, desaba, agua, chaolava, confete, glitch, branco, preto, vagalumes, fogo |
 

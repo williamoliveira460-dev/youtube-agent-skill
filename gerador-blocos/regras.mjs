@@ -1,10 +1,11 @@
 // O que um roteiro pode usar. Compartilhado por gerar.js, mundo.mjs e som.mjs.
 export const AVATARES = ['leo', 'noob', 'bia', 'bacon', 'rico', 'aluno', 'prof', 'diretor', 'dino', 'bebe', 'policial', 'vizinha'];
 export const BLOCOS = ['heroi', 'steve', 'sombra', 'zumbi', 'esqueleto', 'aldeao', 'golem', 'creeper', 'vaca', 'porco', 'galinha', 'abelha', 'phantom', 'dragao', 'ghast'];
-export const OBJETOS = ['arvore', 'casa', 'tocha', 'cama', 'bau', 'portal', 'placa', 'botao', 'cadeira', 'cacto', 'flor', 'mesa', 'porta', 'vidro', 'bloco', 'diamante', 'livro', 'moeda', 'trofeu', 'ilha', 'abrigo', 'berco', 'sofa', 'tela', 'tnt', 'pocao', 'fogo', 'bolo', 'carrinho', 'interroga', 'exclama'];
-export const LUGARES = { rua: 'bairro colorido', parque: 'árvores coloridas', escola: 'frente da escola', sala: 'sala de aula', quarto: 'quarto', corredor: 'corredor da escola', obby: 'plataformas no céu', vazio: 'mundo branco', campo: 'campo de blocos', vila: 'vila de blocos', caverna: 'caverna com minérios', base: 'cidade subterrânea', nether: 'mundo de lava', fim: 'ilha no escuro' };
-export const ACOES = ['parado', 'anda', 'corre', 'pula', 'acena', 'gira', 'treme', 'pisca', 'desmonta', 'cai', 'voa', 'danca', 'soca', 'senta', 'deita', 'chora', 'cresce', 'encolhe', 'some', 'surge', 'comemora', 'aponta', 'tomba', 'sobe', 'queima', 'flutua', 'quebra', 'dano'];
-export const ROSTOS = ['feliz', 'triste', 'bravo', 'susto', 'sorrisao', 'choro', 'serio', 'desconfiado', 'dormindo', 'apaixonado'];
+export const ANIME = ['kai', 'nix', 'gato', 'gatobola'];
+export const OBJETOS = ['terra', 'lua', 'balanca', 'arvore', 'casa', 'tocha', 'cama', 'bau', 'portal', 'placa', 'botao', 'cadeira', 'cacto', 'flor', 'mesa', 'porta', 'vidro', 'bloco', 'diamante', 'livro', 'moeda', 'trofeu', 'ilha', 'abrigo', 'berco', 'sofa', 'tela', 'tnt', 'pocao', 'fogo', 'bolo', 'carrinho', 'interroga', 'exclama'];
+export const LUGARES = { rua: 'bairro colorido', parque: 'árvores coloridas', escola: 'frente da escola', sala: 'sala de aula', quarto: 'quarto', corredor: 'corredor da escola', obby: 'plataformas no céu', vazio: 'mundo branco', campo: 'campo de blocos', vila: 'vila de blocos', caverna: 'caverna com minérios', base: 'cidade subterrânea', nether: 'mundo de lava', fim: 'ilha no escuro', espaco: 'espaço com nebulosa', nave: 'ponte da nave Aurora' };
+export const ACOES = ['parado', 'anda', 'corre', 'pula', 'acena', 'gira', 'treme', 'pisca', 'desmonta', 'cai', 'voa', 'danca', 'soca', 'senta', 'deita', 'chora', 'cresce', 'encolhe', 'some', 'surge', 'comemora', 'aponta', 'tomba', 'sobe', 'queima', 'flutua', 'quebra', 'dano', 'afunda', 'enrola'];
+export const ROSTOS = ['feliz', 'triste', 'bravo', 'susto', 'sorrisao', 'choro', 'serio', 'desconfiado', 'dormindo', 'apaixonado', 'acorda'];
 export const EFEITOS = ['noite', 'tarde', 'chuva', 'neve', 'lava', 'terremoto', 'explosao', 'desaba', 'agua', 'chaolava', 'confete', 'glitch', 'branco', 'preto', 'vagalumes', 'fogo'];
 export const CAMERAS = ['geral', 'medio', 'perto', 'baixo', 'alto', 'cima', 'lateral', 'orbita', 'costas', 'ombro'];
 
@@ -23,7 +24,7 @@ export function validar(r) {
   if (!r.titulo) e.push('Falta o título'); if (!r.cenas?.length) e.push('Faltam as cenas');
   (r.cenas || []).forEach((c, i) => {
     if (!c.fala?.trim()) n(i, 'sem fala'); if (!Object.hasOwn(LUGARES, c.lugar)) n(i, `lugar inválido (${c.lugar})`);
-    for (const [k, l] of [['atores', [...AVATARES, ...BLOCOS]], ['objetos', OBJETOS]]) for (const s of c[k] || []) try { const o = ler(s); if (!l.includes(o.quem)) n(i, `${k}: não existe "${o.quem}"`) } catch (x) { n(i, x.message) }
+    for (const [k, l] of [['atores', [...AVATARES, ...BLOCOS, ...ANIME]], ['objetos', OBJETOS]]) for (const s of c[k] || []) try { const o = ler(s); if (!l.includes(o.quem)) n(i, `${k}: não existe "${o.quem}"`) } catch (x) { n(i, x.message) }
     for (const f of c.efeitos || []) if (!EFEITOS.includes(f)) n(i, `efeito inválido (${f})`);
     for (const k of (c.camera || 'geral').split('>')) { const [a, b] = k.split(':'); if (!CAMERAS.includes(a)) n(i, `câmera inválida (${k})`); if (b && !(b[0] === 'o' ? c.objetos?.[b.slice(1) - 1] : c.atores?.[b - 1])) n(i, `câmera sem alvo (${k})`) }
   }); return e;

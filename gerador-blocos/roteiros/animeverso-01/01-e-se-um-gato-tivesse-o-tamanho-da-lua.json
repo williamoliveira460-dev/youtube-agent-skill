@@ -1,0 +1,15 @@
+{
+  "titulo": "E se um GATO tivesse o tamanho da LUA?",
+  "descricao": "Um gato gigante não ficaria em forma de gato por muito tempo. A culpa é da gravidade.",
+  "hashtags": ["ciencia", "espaco", "curiosidades"],
+  "jogo": "animeverso",
+  "cenas": [
+    { "fala": "E se um *gato* tivesse o tamanho da *Lua*?", "lugar": "nave", "camera": "costas:2>perto:2", "atores": ["gato -2.3,-15 h-2.6 e3.6 g0 acorda", "kai -.6,0 g180 susto treme @.5", "nix .15,-.7 g180 susto"], "texto": "ELE VAI VIRAR|UMA BOLA" },
+    { "fala": "Ele teria quase três mil e quinhentos quilômetros de comprimento, mais ou menos a distância de São Paulo até Lima, no Peru.", "lugar": "espaco", "camera": "geral>perto:1>geral", "atores": ["gato -.8,0 g15"], "objetos": ["lua 1.3,-.3 h1.5"] },
+    { "fala": "O peso? Quase dois *sextilhões* de quilos. Só de gato.", "lugar": "nave", "camera": "perto:1>medio:o1", "atores": ["nix 1,.5 g-25 susto"], "objetos": ["balanca -.2,0"] },
+    { "fala": "E aí mora o problema. Com tanta massa, a gravidade do gato começa a puxar o *próprio gato*.", "lugar": "espaco", "camera": "perto>medio", "atores": ["gato 0,0 susto afunda @.3"] },
+    { "fala": "As orelhas afundam. As patas afundam. Osso *nenhum* aguenta.", "lugar": "espaco", "camera": "medio>orbita", "atores": ["gato 0,0 susto enrola"] },
+    { "fala": "Em poucas horas, ele desaba e vira uma *bola*. É o mesmo motivo de planeta ser redondo.", "lugar": "espaco", "camera": "perto>geral", "atores": ["gatobola 0,0 g0 dormindo surge"], "objetos": ["terra -2,-1.2 h1 surge @.55", "lua 2,-1.2 h1 e.6 surge @.65"] },
+    { "fala": "No fim, você teria uma *lua peluda* em volta da Terra. E ela acabou de olhar pra você...", "lugar": "espaco", "camera": "geral>perto:1", "atores": ["gatobola .9,.4 g0 acorda"], "objetos": ["terra -1.1,-1.6 h.6 e1.5"] }
+  ]
+}

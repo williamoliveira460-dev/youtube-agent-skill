@@ -3,7 +3,9 @@ import * as T from 'three';
 import { ler, planos, legendas, AVATARES } from './regras.mjs';
 import { ATORES, OBJETOS, L, M, rnd } from './pecas.mjs';
 import { avatar } from './avatares.mjs';
-import { LUGARES } from './lugares.mjs';
+import { LUGARES as TERRENOS } from './lugares.mjs';
+import { ANIMES, COISAS, ESPACO } from './animeverso.mjs';
+const LUGARES = { ...TERRENOS, ...ESPACO };
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x) }, mix = (a, b, k) => a + (b - a) * k, PI = Math.PI, mod = (a, b) => ((a % b) + b) % b;
 const mola = u => u <= 0 ? .001 : 1 + Math.exp(-u * 7) * -Math.cos(u * 16);
 export function montar(tela, W, r) {
@@ -26,7 +28,7 @@ export function montar(tela, W, r) {
   // cenas
   const locais = {}, local = n => { if (!locais[n]) { locais[n] = LUGARES[n](); S.add(locais[n]) } return locais[n] };
   const elenco = cenas.map(s => { const g = new T.Group(); g.visible = false; S.add(g); local(s.lugar);
-    const fazer = (txt, obj) => { const o = ler(txt); o.g = obj ? OBJETOS[o.quem]({ texto: o.texto, cor: o.cor }) : AVATARES.includes(o.quem) ? avatar(o.quem) : ATORES[o.quem](); o.obj = obj; o.e = (o.esc || 1) * (o.g.esc || 1); o.alt = (o.g.alt || (o.quem === 'casa' ? 4 : ['placa', 'tela', 'porta', 'cadeira', 'arvore', 'portal'].includes(o.quem) ? 2.8 : 1)) * o.e; o.g.rosto?.(o.rosto); o.mats = null; g.add(o.g); return o };
+    const fazer = (txt, obj) => { const o = ler(txt); o.g = ANIMES[o.quem] ? ANIMES[o.quem]() : COISAS[o.quem] ? COISAS[o.quem]() : obj ? OBJETOS[o.quem]({ texto: o.texto, cor: o.cor }) : AVATARES.includes(o.quem) ? avatar(o.quem) : ATORES[o.quem](); o.obj = obj; o.e = (o.esc || 1) * (o.g.esc || 1); o.alt = (o.g.alt || (o.quem === 'casa' ? 4 : ['placa', 'tela', 'porta', 'cadeira', 'arvore', 'portal'].includes(o.quem) ? 2.8 : 1)) * o.e; o.g.rosto?.(o.rosto); o.mats = null; g.add(o.g); return o };
     return { g, atores: (s.atores || []).map(x => fazer(x)), objetos: (s.objetos || []).map(x => fazer(x, 1)) } });
   const pose = (o, t, s) => {
     const g = o.g, k0 = o.em || 0, dur = s.fim - s.inicio, u = t - s.inicio - k0 * dur, on = u >= 0, A = on ? o.acao : 'parado', k = cl(u / Math.max(.5, dur * (1 - k0))), p = g.p || {}, f = o.x * 1.7 + o.z;
@@ -54,6 +56,7 @@ export function montar(tela, W, r) {
     if (A === 'dano') { x += Math.sin(u * 40) * .06 * Math.exp(-u * 3); if (cp) cp.rotation.x = -.25 * Math.exp(-u * 4); br(-.7, -.7, .5, .5) }
     if (A === 'desmonta') { const G = 11; Object.entries(p).forEach(([n, q], i) => { const a = i * 1.05 + .4, vy = 4.2 + i % 3, lim = q.base.y * .92, tf = (vy + Math.sqrt(vy * vy + 2 * G * lim)) / G, w = Math.min(u, tf); q.position.set(q.base.x + Math.sin(a) * w * 1.5, q.base.y + vy * w - G / 2 * w * w, q.base.z + Math.cos(a) * w * 1.4); q.rotation.set(w * (2 + i), w * 2, w * (i - 2)) }) }
     if (A === 'quebra') { e *= Math.max(.001, 1 - u * 5); if (u > .2) g.visible = false }
+    g.vivo?.({ t, u, k, A, on, dur });
     // cor: dano fica vermelho, creeper pisca branco
     const tinta = A === 'dano' && u < .55 ? 1 : A === 'pisca' && Math.sin(u * 22) > .2 ? 2 : A === 'queima' ? 3 : 0;
     if (tinta || o.tinta) { if (!o.mats) { o.mats = []; g.traverse(q => { if (q.isMesh && !q.fogo) { const a = Array.isArray(q.material) ? q.material : [q.material], n = a.map(m => { const z = m.clone(); o.mats.push([z, z.emissive?.clone(), z.color.clone()]); return z }); q.material = Array.isArray(q.material) ? n : n[0] } }) } for (const [m, em, co] of o.mats) { if (em) { m.emissive.copy(em); if (tinta) m.emissive.set([0, 0xd01818, 0xffffff, 0x8a3000][tinta]).multiplyScalar(tinta === 2 ? .55 : .7) } else m.color.copy(co).lerp(new T.Color('#ff2020'), tinta === 1 ? .55 : 0) } o.tinta = tinta }
@@ -63,7 +66,7 @@ export function montar(tela, W, r) {
   };
   const camera = (pl, t, s, el, lg) => {
     const [tipo, alvo] = pl.cam.split(':'), k = (t - pl.a) / (pl.b - pl.a), a = alvo ? alvo[0] === 'o' ? el.objetos[alvo.slice(1) - 1] : el.atores[alvo - 1] : el.atores[0] || el.objetos[0] || { px: 0, py: 0, pz: 0, alt: 2, g2: 0, ea: 1 };
-    const alt = a.alt * cl(a.ea, .35, 3), E = Math.max(.16, alt / 2.1), g0 = Math.atan2(Math.sin(a.g2), Math.cos(a.g2)), q = a.obj ? 0 : Math.abs(g0) > 1.9 ? g0 : cl(g0, -1.25, 1.25) * .55, LG = { tela: 9.6, placa: 6.4, bloco: 5, moeda: 4, botao: a.texto ? 6.4 : 4, cadeira: 6, portal: 8, casa: 9, porta: 4.8, cama: 5.4, bau: 4.2, trofeu: 3.6, bolo: 4.6, diamante: 3.4, cacto: 5, flor: 1.6, tocha: 2.6, mesa: 3.4 }, BI = { vaca: 1.9, porco: 2, galinha: 1.7, abelha: 2.1, phantom: 3.4, dragao: 3.4, ghast: 2.1 }; let ang = q + .28, d, h, my, f = 50, X = a.px, Z = a.pz; const Y = a.py;
+    const alt = a.alt * cl(a.ea, .35, 3), E = Math.max(.16, alt / 2.1), g0 = Math.atan2(Math.sin(a.g2), Math.cos(a.g2)), q = a.obj ? 0 : Math.abs(g0) > 1.9 ? g0 : cl(g0, -1.25, 1.25) * .55, LG = { tela: 9.6, placa: 6.4, bloco: 5, moeda: 4, botao: a.texto ? 6.4 : 4, cadeira: 6, portal: 8, casa: 9, porta: 4.8, cama: 5.4, bau: 4.2, trofeu: 3.6, bolo: 4.6, diamante: 3.4, cacto: 5, terra: 5, lua: 5, balanca: 3.6, flor: 1.6, tocha: 2.6, mesa: 3.4 }, BI = { vaca: 1.9, porco: 2, galinha: 1.7, abelha: 2.1, phantom: 3.4, dragao: 3.4, ghast: 2.1, nix: 1.9, gato: 1.75, gatobola: 2.1 }; let ang = q + .28, d, h, my, f = 50, X = a.px, Z = a.pz; const Y = a.py;
     if (tipo === 'perto' || a.obj && tipo === 'medio') { d = mix(2.35, 2, k) * E; my = Y + alt * (a.obj ? .5 : BI[a.quem] ? .5 : .7); h = my + .18 * Math.min(1, E); f = 46; ang = q + .16; if (a.obj) { d = (LG[a.quem] || 3.4) * mix(1.04, .9, k) * (a.ea * a.e); my = Y + ({ tela: 1.75, placa: 1.6, botao: 1.7, cadeira: 2, porta: 1.4, portal: 2.4, casa: 2, cacto: 1.4 }[a.quem] ?? .45) * a.e; h = my + .35; ang = .12 } else d *= BI[a.quem] || 1 } else if (tipo === 'medio') { d = mix(3.9, 3.5, k) * E; my = Y + alt * .56; h = my + .25 } else if (tipo === 'baixo') { d = 3.5 * E; my = Y + alt * mix(.62, .75, k); h = .28; f = 56; ang = q - .35 }
     else if (tipo === 'alto') { d = mix(7, 6.2, k) * E; my = Y + alt * .3; h = my + 6 * E } else if (tipo === 'cima') { d = .6; my = Y; h = my + mix(8, 10, k) * E } else if (tipo === 'lateral') { ang = q + 1.15; d = 4.2 * E; my = Y + alt * .52; h = my + .3 } else if (tipo === 'orbita') { ang = mix(-.75, .75, k); d = 4.6 * E; my = Y + alt * .52; h = my + .7 }
     else if (tipo === 'costas') { ang = (Math.abs(a.g2) > 2 ? 0 : a.g2 + PI) + mix(.32, .2, k); d = 4.1 * E; my = Y + alt * .75; h = my + .75 * E; f = 56 } else if (tipo === 'ombro') { const b = el.atores[1] || el.objetos[0] || a; const w = Math.atan2(a.px - b.px, a.pz - b.pz); ang = w + .32; const D = Math.hypot(a.px - b.px, a.pz - b.pz); X = b.px; Z = b.pz; d = D + 2.1 * E; my = b.py + b.alt * .62; h = Math.max(my, Y + alt * .8) + .15; f = 48 }
