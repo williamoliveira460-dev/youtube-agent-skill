@@ -4,6 +4,7 @@
   "hashtags": ["ciencia", "terra", "curiosidades"],
   "jogo": "animeverso",
   "filme": "terra",
+  "narrador": "supertonic:6",
   "cenas": [
     {"fala": "E se a Terra *parasse* de girar por um segundo?", "lugar": "espaco", "camera": "geral", "atores": ["kai -.75,1.3 h-.2 g25 susto voa", "nix .85,1.4 h0 g-25 susto voa"], "objetos": ["terratrava 0,-1.2 h2 e1.5"], "texto": "1 SEGUNDO.|SÓ 1."},
     {"fala": "Agora mesmo, parado aí, você está girando junto com o planeta. No Brasil, a mais de *mil e quatrocentos* quilômetros por hora.", "lugar": "cidade", "camera": "medio:1>geral", "atores": ["kai -.5,1.2 g10 desconfiado", "nix .65,1.3 g-15"], "objetos": ["predios 0,0", "setas 0,0"], "contador": [0, 1400, "KM/H"]},

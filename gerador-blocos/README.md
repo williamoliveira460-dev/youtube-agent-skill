@@ -43,6 +43,17 @@ node gerar.js roteiros/semana-01/01-*.json             # vídeo final, 1080x1920
 
 O vídeo sai em `saida/NOME/`. No fim, o programa mostra o título e a descrição para colar no YouTube.
 
+### Outra voz
+
+Com `"narrador": "supertonic:6"` no roteiro, a narração usa o Supertonic 3 (licença MIT, dez vozes, de 0 a 9). `"narrador": "faber"` usa a voz Faber do Piper (domínio público). Sem esse campo, vale a voz padrão. O Supertonic sai um pouco diferente a cada gravação: grave algumas vezes, fique com a melhor e passe em `gerar.js ... --narracao=ARQ`. Para instalar:
+
+```bash
+curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2
+tar xjf sherpa-onnx-supertonic-3-*.tar.bz2 && mkdir -p voz && mv sherpa-onnx-supertonic-3-*/ voz/supertonic
+curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium.tar.bz2
+tar xjf vits-piper-pt_BR-faber-medium.tar.bz2 && mv vits-piper-pt_BR-faber-medium voz/faber
+```
+
 ## Escrever um roteiro
 
 ```json
