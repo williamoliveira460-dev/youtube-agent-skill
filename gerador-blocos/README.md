@@ -8,6 +8,18 @@ Transforma um roteiro `.json` em um Short vertical com cenário 3D, personagens,
 
 Não usa chave de API nem serviço pago.
 
+### Filmes: visual de cinema
+
+Com `"filme": "NOME"` no roteiro, o vídeo é desenhado por `filmes/NOME.mjs`, um filme dirigido plano a plano, no lugar do cenário automático. As `cenas` continuam mandando na voz e nas legendas.
+
+- `filmes/cine.mjs` é a câmera: borrão de movimento, desfoque de fundo, brilho, correção de cor, fumaça e céu.
+- `filmes/terra.mjs` é o exemplo: cidade que se quebra em pedaços, planeta com mapa real e polo com aurora.
+- `filmes/NOME-som.py`, se existir, faz a trilha. Sem ele, vale o `som.mjs`.
+- Confira planos soltos antes do vídeo todo: `node render.js 432 PASTA ROTEIRO 1.5,8,12 8` (o último número é a qualidade do borrão). O roteiro precisa já ter passado pelo `voz.py`.
+- O render final é bem mais lento que o dos outros visuais.
+
+Os mapas da Terra em `filmes/img` são imagens da NASA, tiradas do pacote `three-globe` (MIT). A letra é a Montserrat (OFL, licença em `filmes/legenda-LICENCA.txt`).
+
 ## Instalar
 
 Precisa de Node 20+, Python 3.10+ e ffmpeg.
