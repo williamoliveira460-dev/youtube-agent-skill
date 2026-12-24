@@ -8,7 +8,7 @@ let TX; const COR = x => new T.Color(x), V3 = (x, y, z) => new T.Vector3(x, y, z
 export async function prepara() { const l = new T.TextureLoader(), f = (n, srgb) => l.loadAsync('/filmes/img/' + n).then(t => { if (srgb) t.colorSpace = T.SRGBColorSpace; t.wrapS = T.RepeatWrapping; t.anisotropy = 8; return t }); const [dia, noite, agua] = await Promise.all([f('earth-blue-marble.jpg', 1), f('earth-night.jpg', 1), f('earth-water.png')]); TX = { dia, noite, agua } }
 
 // ---------- Kai com cotovelo, joelho e cabelo que balança ----------
-function ator() {
+export function ator() {
   const G = ANIMES.kai(), J = {}, dobra = (n, y, lim, r, cor) => { const p = G.p[n], j = new T.Group(); j.position.y = y; for (const k of [...p.children]) if (k.position.y < lim) { k.position.y -= y; j.add(k) } const m = new T.Mesh(new T.SphereGeometry(r, 20, 14), G.p.pe.children[0].material.clone()); m.material.color.set(cor); m.castShadow = true; j.add(m); p.add(j); return j };
   { const q = new T.Mesh(new T.SphereGeometry(.225, 24, 16), G.p.pe.children[0].material.clone()); q.material.color.set('#2b2d42'); q.position.y = -.3; q.scale.set(1, .8, .74); G.p.tronco.add(q) }
   J.ce = dobra('be', -.29, -.31, .083, '#f6f8ff'); J.cd = dobra('bd', -.29, -.31, .083, '#f6f8ff'); J.je = dobra('pe', -.44, -.46, .104, '#2b2d42'); J.jd = dobra('pd', -.44, -.46, .104, '#2b2d42');
@@ -24,8 +24,9 @@ function ator() {
     const pis = P.rosto === undefined || P.rosto === 'normal' || P.rosto === 'serio' ? (t * .37 + .2) % 1 > .955 : false; G.rosto(pis ? 'dormindo' : P.rosto); G.vivo({ t })
   }; return G;
 }
-const voando = (t, f = 1) => ({ bE: [-.5 + treme(t * .35, 1) * .9 * f, 1.5 + treme(t * .3, 2) * .7], bD: [-.4 + treme(t * .33, 3) * .9 * f, 1.6 + treme(t * .31, 4) * .7], cE: .6 + treme(t * .3, 5) * .5, cD: .6 + treme(t * .34, 6) * .5, pE: [-.5 + treme(t * .28, 7) * .8 * f, .25], pD: [.4 + treme(t * .27, 8) * .8 * f, .25], jE: .8 + treme(t * .3, 9) * .5, jD: .9 + treme(t * .26, 10) * .5, rosto: 'susto', vento: .35 });
+export const voando = (t, f = 1) => ({ bE: [-.5 + treme(t * .35, 1) * .9 * f, 1.5 + treme(t * .3, 2) * .7], bD: [-.4 + treme(t * .33, 3) * .9 * f, 1.6 + treme(t * .31, 4) * .7], cE: .6 + treme(t * .3, 5) * .5, cD: .6 + treme(t * .34, 6) * .5, pE: [-.5 + treme(t * .28, 7) * .8 * f, .25], pD: [.4 + treme(t * .27, 8) * .8 * f, .25], jE: .8 + treme(t * .3, 9) * .5, jD: .9 + treme(t * .26, 10) * .5, rosto: 'susto', vento: .35 });
 
+export const nixPose = (N, t, o = {}) => { const p = N.p; for (const n in p) { p[n].position.copy(p[n].base); p[n].rotation.set(0, 0, 0) } N.position.set(...(o.pos || [0, 0, 0])); N.rotation.set(...(o.rot || [0, 0, 0]), 'YXZ'); N.scale.setScalar(o.esc || 1); N.corpo.position.set(0, Math.sin(t * 3) * .01, 0); N.rosto(o.rosto); p.cab.rotation.set(...(o.cab || [0, 0, 0])); for (const n of ['be', 'bd', 'pe', 'pd']) if (o[n]) p[n].rotation.set(...o[n]); N.vivo({ t, A: o.A }) };
 // ---------- texturas ----------
 const tex = (w, h, f, rx, ry) => { const t = tela(w, h, f); t.wrapS = t.wrapT = T.RepeatWrapping; if (rx) t.repeat.set(rx, ry); t.anisotropy = 8; return t };
 const fachada = () => tex(512, 256, g => { // esquerda: janela; direita: parede lisa
@@ -126,7 +127,6 @@ export default function filme({ W, H, cenas }) {
   })();
 
   // ================= PLANOS =================
-  const nixPose = (N, t, o = {}) => { const p = N.p; for (const n in p) { p[n].position.copy(p[n].base); p[n].rotation.set(0, 0, 0) } N.position.set(...(o.pos || [0, 0, 0])); N.rotation.set(...(o.rot || [0, 0, 0]), 'YXZ'); N.scale.setScalar(o.esc || 1); N.corpo.position.set(0, Math.sin(t * 3) * .01, 0); N.rosto(o.rosto); p.cab.rotation.set(...(o.cab || [0, 0, 0])); for (const n of ['be', 'bd', 'pe', 'pd']) if (o[n]) p[n].rotation.set(...o[n]); N.vivo({ t, A: o.A }) };
   const pausa = .86; // a Terra trava em 0,86 s, na palavra "parasse"
   const planos = [
     { a: 0, b: 2.406, obt: .7, faz(t, u, k) {

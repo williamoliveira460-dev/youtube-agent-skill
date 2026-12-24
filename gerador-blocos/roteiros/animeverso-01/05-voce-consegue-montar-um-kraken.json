@@ -1,0 +1,18 @@
+{
+  "titulo": "Você consegue montar um KRAKEN?",
+  "descricao": "Todas as peças deste monstro existem no mar.",
+  "hashtags": ["kraken", "oceano", "ciencia"],
+  "jogo": "animeverso",
+  "filme": "kraken",
+  "narrador": "supertonic:5",
+  "cenas": [
+    {"fala": "Você consegue montar um *Kraken* usando só animais de verdade?", "voz": "Você consegue montar um Cráquen, usando só animais de verdade?", "lugar": "vazio"},
+    {"fala": "Começa pelos *olhos*. Os da lula-gigante são do tamanho de um prato. Lá no fundo escuro, ela te vê primeiro.", "lugar": "vazio"},
+    {"fala": "Coração? Um é pouco. O polvo tem *três*, e o sangue dele é azul.", "voz": "Coração? Um é pouco! O pólvo tem três, e o sangue dele é azul.", "lugar": "vazio"},
+    {"fala": "Agora o *cérebro*. A maior parte dos neurônios do polvo fica nos braços. Cada braço quase pensa sozinho.", "voz": "Agora o cérebro. A maior parte dos neurônios do pólvo fica nos braços. Cada braço quase pensa sozinho.", "lugar": "vazio"},
+    {"fala": "E as *ventosas*? Pega as da lula-gigante, com dentinhos em volta.", "lugar": "vazio"},
+    {"fala": "Oito braços que pensam, três corações, olho de prato. Está *vivo!*", "voz": "Oito braços que pensam. Três corações. Olho de prato. Está vivo!", "lugar": "vazio"},
+    {"fala": "Aí ele sobe na praia pra te pegar e... *desmonta*. Sem água pra segurar, e sem nenhum osso.", "voz": "Aí ele sobe na praia pra te pegar e... desmonta! Sem água pra segurar, e sem nenhum osso.", "lugar": "vazio"},
+    {"fala": "Corre, antes que a maré suba e ele se levante de *novo*...", "voz": "Corre! Antes que a maré suba, e ele se levante de novo.", "lugar": "vazio"}
+  ]
+}
