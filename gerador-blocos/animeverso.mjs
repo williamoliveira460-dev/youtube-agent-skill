@@ -2,6 +2,7 @@
 // sombra em degraus (toon) e contorno escuro em volta de cada peça.
 import * as T from 'three';
 import { tela } from './avatares.mjs';
+import cidade from './cidade.mjs';
 const PI = Math.PI, ch = {}, memo = (k, f) => ch[k] ??= f(), mix = (a, b, k) => a + (b - a) * k, cl = x => Math.min(1, Math.max(0, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x) };
 let s0 = 77; const rnd = () => (s0 = (s0 * 16807) % 2147483647) / 2147483647;
 const degraus = memo('deg', () => { const t = new T.DataTexture(new Uint8Array([135, 205, 255]), 3, 1, T.RedFormat); t.minFilter = t.magFilter = T.NearestFilter; t.needsUpdate = true; return t });
@@ -317,3 +318,6 @@ export const ESPACO = {
     cx(8.6, .08, .1, luz('#3df0ff'), 0, .95, -3.38, 0); cx(8.6, .08, .1, luz('#3df0ff'), 0, 4.98, -3.38, 0); cx(12, .2, 11, ES, 0, 6.3, 1, 0); g.traverse(k => { k.castShadow = false }); const l = new T.PointLight('#cfe0ff', 26, 14, 1.2); l.position.set(0, 3.4, -2.9); g.add(l); return g
   },
 };
+
+// Peças da cidade e do polo, em cidade.mjs
+{ const c = cidade({ grupo, peca, caixa, esf, cap, cil, cone, luz, tom, memo, fofo, mapaTerra, ceuEstrelado }); Object.assign(COISAS, c.COISAS); Object.assign(ESPACO, c.LUGARES); Object.assign(ANIMES, c.ANIMES) }
