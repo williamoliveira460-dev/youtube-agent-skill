@@ -3,6 +3,7 @@
 import * as T from 'three';
 import { tela } from './avatares.mjs';
 import cidade from './cidade.mjs';
+import norte from './norte.mjs';
 const PI = Math.PI, ch = {}, memo = (k, f) => ch[k] ??= f(), mix = (a, b, k) => a + (b - a) * k, cl = x => Math.min(1, Math.max(0, x)), sm = x => { x = cl(x); return x * x * (3 - 2 * x) };
 let s0 = 77; const rnd = () => (s0 = (s0 * 16807) % 2147483647) / 2147483647;
 const degraus = memo('deg', () => { const t = new T.DataTexture(new Uint8Array([135, 205, 255]), 3, 1, T.RedFormat); t.minFilter = t.magFilter = T.NearestFilter; t.needsUpdate = true; return t });
@@ -248,13 +249,7 @@ export const COISAS = {
     const G = new T.Group(); G.alt = 2.8; caudaCobra(G); const f = peca(G, esf(.5), luz('#d8fbff'), -.3, .92, .22, 0); f.scale.set(1.3, .22, .5); const e = grupo(G, -.3, 0, .1); espada(e, 1); e.scale.setScalar(1.25); const ra = grupo(G, -.3, 1.7, -.25); for (let i = 0; i < 12; i++) { const k = peca(ra, memo('raio', () => new T.PlaneGeometry(.28, 5).translate(0, 2.6, 0)), memo('mraio', () => new T.MeshBasicMaterial({ color: '#9ff0ff', transparent: true, opacity: .16, side: 2, depthWrite: false, toneMapped: false })), 0, 0, 0, 0); k.rotation.z = i * PI / 6; k.castShadow = false }
     G.vivo = ({ t, k }) => { const q = sm(k * 2.6); e.position.y = mix(-1.3, 1.05, q) + Math.sin(t * 2) * .05; e.rotation.y = Math.sin(t * 1.2) * .5; ra.rotation.z = t * .25; ra.scale.setScalar(Math.max(.001, q)); f.scale.y = .22 + .04 * Math.sin(t * 9) }; return G;
   },
-  atlas() {
-    const G = new T.Group(); G.alt = 1.7; const c = grupo(G, 0, .85, 0); c.rotation.x = -.35; const pg = (k, f) => memo('pg' + k, () => new T.MeshBasicMaterial({ toneMapped: false, map: tela(384, 512, f) })), bege = g => { g.fillStyle = '#fff1cf'; g.fillRect(0, 0, 384, 512); g.strokeStyle = '#d9b878'; g.lineWidth = 8; g.strokeRect(20, 20, 344, 472) };
-    const vazia = pg('v', g => { bege(g); g.setLineDash([16, 14]); g.strokeStyle = '#b99a66'; g.lineWidth = 5; g.strokeRect(62, 76, 260, 360) }), mapa = pg('m', g => { bege(g); g.strokeStyle = '#2f7d4a'; g.lineWidth = 15; g.lineCap = 'round'; for (let i = 0; i < 8; i++) { const x = 66 + i * 36, y = 130 + Math.abs(i - 3.5) * 24; g.beginPath(); g.moveTo(192, 370); g.quadraticCurveTo(x, 300, x, y); g.stroke(); g.fillStyle = '#2f7d4a'; g.beginPath(); g.ellipse(x, y, 16, 12, 0, 0, 7); g.fill(); g.fillStyle = '#ff2a2a'; g.beginPath(); g.arc(x, y - 1, 5, 0, 7); g.fill() } g.beginPath(); g.fillStyle = '#2f7d4a'; g.ellipse(192, 385, 80, 34, 0, 0, 7); g.fill() });
-    for (const s of [-1, 1]) { const p = grupo(c); p.rotation.y = -s * .2; caixa(p, .92, 1.2, .05, '#1d3270', s * .47, 0, -.05, .014); caixa(p, .84, 1.12, .07, '#fff1cf', s * .44, 0, 0, .006); const m = new T.Mesh(new T.PlaneGeometry(.82, 1.1), s < 0 ? vazia : pg('s', bege)); m.position.set(s * .44, 0, .037); p.add(m); if (s < 0) c.esq = p; else { c.sel = Array.from({ length: 7 }, (_, i) => { const a = i / 7 * 2 * PI + PI / 2; const k = peca(p, esf(.075), '#c9ad7a', .44 - Math.cos(a) * .25, Math.sin(a) * .25 + .04, .06, .008); k.scale.z = .4; return k }); } } caixa(c, .1, 1.22, .07, OURO, 0, 0, -.06, .01);
-    const f = grupo(c), folha = new T.Mesh(new T.PlaneGeometry(.82, 1.1), mapa); folha.material.side = 2; f.add(folha); const au = peca(f, new T.PlaneGeometry(1.05, 1.33), new T.MeshBasicMaterial({ color: '#8ff0ff', transparent: true, opacity: .5, side: 2, depthWrite: false, toneMapped: false }), 0, 0, -.012, 0), bri = Array.from({ length: 18 }, (_, i) => { const k = peca(c, esf(.03), luz(i % 2 ? '#ffe14a' : '#8ff0ff'), 0, 0, 0, 0); k.a = i * 2.4; return k }), fim = new T.Vector3(-.421, 0, .16);
-    G.vivo = ({ t, u, k, dur }) => { const q = sm(k / .36), n = u - dur * .36; f.position.set(mix(1.1, fim.x, q), mix(1.7, 0, q) + Math.sin(q * PI) * .15, mix(.9, fim.z, q)); f.rotation.set(0, mix(-3, .2, q), (1 - q) * .8); au.material.opacity = n > 0 ? .5 * Math.exp(-n * 1.5) + .12 : .5; c.position.y = .85 + Math.sin(t * 1.6) * .05; c.sel[0].material = n > 0 ? luz('#39d8ff') : tom('#c9ad7a'); c.sel[0].scale.setScalar(n > 0 ? 1 + .6 * Math.exp(-n * 4) : 1); c.sel[0].scale.z = .4; bri.forEach(b => { b.visible = n > 0 && n < 1.2; b.position.set(fim.x + Math.cos(b.a) * n * .9, Math.sin(b.a) * n * .9, .3 + n * .3) }) }; return G;
-  },
+  atlas: () => atlas(1), atlas2: () => atlas(2),
   ossocheio: () => osso(true), ossooco: () => osso(false),
   ossada() {
     const G = new T.Group(); G.alt = 2.4; const l = [], sol = (x, y, z) => { const g = grupo(G, x, y, z); g.base = g.position.clone(); g.f = l.length * 1.3; l.push(g); return g };
@@ -281,6 +276,17 @@ export const COISAS = {
     G.vivo = ({ t, k, u, dur }) => { const q = u - dur * .62, r = q > 0; prato.rotation.z = r ? 0 : Math.sin(t * 38) * .05 * k; h.position.y = .5 - sm(k * 1.5) * .28; prato.visible = !r; g.position.y = r ? Math.max(-.08, .13 - q * 2) : .13; g.vivo({ t, u: 0, k: 0, A: '', on: true }); cacos.forEach(c => { c.visible = r && q < 1.4; if (r) { c.position.set(Math.sin(c.a) * c.v * q, .4 + 2.2 * c.v * q - 3.4 * q * q, Math.cos(c.a) * c.v * q); c.rotation.set(q * 9, q * 7, 0) } }) }; return G;
   },
 };
+
+// atlas com n0 páginas: a última entra durante a cena
+function atlas(n0) {
+    const G = new T.Group(); G.alt = 1.7; const c = grupo(G, 0, .85, 0); c.rotation.x = -.35; const pg = (k, f) => memo('pg' + k, () => new T.MeshBasicMaterial({ toneMapped: false, map: tela(384, 512, f) })), bege = g => { g.fillStyle = '#fff1cf'; g.fillRect(0, 0, 384, 512); g.strokeStyle = '#d9b878'; g.lineWidth = 8; g.strokeRect(20, 20, 344, 472) };
+    const vazia = pg('v', g => { bege(g); g.setLineDash([16, 14]); g.strokeStyle = '#b99a66'; g.lineWidth = 5; g.strokeRect(62, 76, 260, 360) }), mapa = pg('m', g => { bege(g); g.strokeStyle = '#2f7d4a'; g.lineWidth = 15; g.lineCap = 'round'; for (let i = 0; i < 8; i++) { const x = 66 + i * 36, y = 130 + Math.abs(i - 3.5) * 24; g.beginPath(); g.moveTo(192, 370); g.quadraticCurveTo(x, 300, x, y); g.stroke(); g.fillStyle = '#2f7d4a'; g.beginPath(); g.ellipse(x, y, 16, 12, 0, 0, 7); g.fill(); g.fillStyle = '#ff2a2a'; g.beginPath(); g.arc(x, y - 1, 5, 0, 7); g.fill() } g.beginPath(); g.fillStyle = '#2f7d4a'; g.ellipse(192, 385, 80, 34, 0, 0, 7); g.fill() });
+    for (const s of [-1, 1]) { const p = grupo(c); p.rotation.y = -s * .2; caixa(p, .92, 1.2, .05, '#1d3270', s * .47, 0, -.05, .014); caixa(p, .84, 1.12, .07, '#fff1cf', s * .44, 0, 0, .006); const m = new T.Mesh(new T.PlaneGeometry(.82, 1.1), s < 0 ? vazia : pg('s', bege)); m.position.set(s * .44, 0, .037); p.add(m); if (s < 0) c.esq = p; else { c.sel = Array.from({ length: 7 }, (_, i) => { const a = i / 7 * 2 * PI + PI / 2; const k = peca(p, esf(.075), '#c9ad7a', .44 - Math.cos(a) * .25, Math.sin(a) * .25 + .04, .06, .008); k.scale.z = .4; return k }); } } caixa(c, .1, 1.22, .07, OURO, 0, 0, -.06, .01);
+    const f = grupo(c), folha = new T.Mesh(new T.PlaneGeometry(.82, 1.1), mapa); folha.material.side = 2; f.add(folha); const au = peca(f, new T.PlaneGeometry(1.05, 1.33), new T.MeshBasicMaterial({ color: '#8ff0ff', transparent: true, opacity: .5, side: 2, depthWrite: false, toneMapped: false }), 0, 0, -.012, 0), bri = Array.from({ length: 18 }, (_, i) => { const k = peca(c, esf(.03), luz(i % 2 ? '#ffe14a' : '#8ff0ff'), 0, 0, 0, 0); k.a = i * 2.4; return k }), fim = new T.Vector3(-.421, 0, .16);
+    if (n0 > 1) folha.material = pg('runa', g => { bege(g); g.lineCap = g.lineJoin = 'round'; g.strokeStyle = '#ffb84a'; g.lineWidth = 16; g.beginPath(); for (let x = 60; x <= 324; x += 6) g.lineTo(x, 392 + Math.sin(x * .06) * 26); g.stroke(); g.strokeStyle = '#2b2350'; g.lineWidth = 26; g.beginPath(); g.moveTo(192, 330); g.lineTo(192, 96); g.moveTo(116, 172); g.lineTo(192, 96); g.lineTo(268, 172); g.stroke() }), folha.material.side = 2;
+    const selo = c.sel[n0 - 1]; for (let i = 0; i < n0 - 1; i++) { c.sel[i].material = luz('#39d8ff'); }
+    G.vivo = ({ t, u, k, dur }) => { const q = sm(k / .36), n = u - dur * .36; f.position.set(mix(1.1, fim.x, q), mix(1.7, 0, q) + Math.sin(q * PI) * .15, mix(.9, fim.z, q)); f.rotation.set(0, mix(-3, .2, q), (1 - q) * .8); au.material.opacity = n > 0 ? .5 * Math.exp(-n * 1.5) + .12 : .5; c.position.y = .85 + Math.sin(t * 1.6) * .05; selo.material = n > 0 ? luz('#39d8ff') : tom('#c9ad7a'); selo.scale.setScalar(n > 0 ? 1 + .6 * Math.exp(-n * 4) : 1); selo.scale.z = .4; bri.forEach(b => { b.visible = n > 0 && n < 1.2; b.position.set(fim.x + Math.cos(b.a) * n * .9, Math.sin(b.a) * n * .9, .3 + n * .3) }) }; return G;
+}
 
 // ---------- cenários ----------
 function ceuEstrelado(g) {
@@ -321,3 +327,5 @@ export const ESPACO = {
 
 // Peças da cidade e do polo, em cidade.mjs
 { const c = cidade({ grupo, peca, caixa, esf, cap, cil, cone, luz, tom, memo, fofo, mapaTerra, ceuEstrelado }); Object.assign(COISAS, c.COISAS); Object.assign(ESPACO, c.LUGARES); Object.assign(ANIMES, c.ANIMES) }
+// Fenrir, deuses, anões, Sol e buraco negro, em norte.mjs
+{ const c = norte({ grupo, peca, caixa, esf, cap, cil, cone, luz, tom, memo, fofo, mapaTerra, ceuEstrelado, japones, kai, nix, vara, pinheiro, COISAS, ESPACO }); Object.assign(COISAS, c.COISAS); Object.assign(ESPACO, c.LUGARES); Object.assign(ANIMES, c.ANIMES) }

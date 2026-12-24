@@ -4,7 +4,7 @@ Transforma um roteiro `.json` em um Short vertical com cenário 3D, personagens,
 
 - **`"jogo": "roblox"`**: avatares arredondados, com expressões no rosto, em bairro, escola, quarto e obby.
 - **`"jogo": "minecraft"`**: mundo de blocos com textura quadriculada, corações de vida na tela e monstros.
-- **`"jogo": "animeverso"`**: Kai, Nix e o espaço, com traço de anime, contorno e olhos grandes. O código fica em `animeverso.mjs` e `cidade.mjs`.
+- **`"jogo": "animeverso"`**: Kai, Nix e o espaço, com traço de anime, contorno e olhos grandes. O código fica em `animeverso.mjs`, `cidade.mjs` e `norte.mjs`.
 
 Não usa chave de API nem serviço pago.
 
@@ -90,14 +90,18 @@ tar xjf vits-piper-pt_BR-faber-medium.tar.bz2 && mv vits-piper-pt_BR-faber-mediu
 | Lista | Opções |
 |---|---|
 | Avatares (estilo Roblox) | leo, noob, bia, bacon, rico, aluno, prof, diretor, dino, bebe, policial, vizinha |
-| Animeverso | kai, nix, gato, gatobola, drago, dragoasinha, dragoraiox, dragovoo, susanoo, susanoogolpe, princesa, aldeao, aldea, orochi, orochiolhos, orochibebe, pinguim |
+| Animeverso | kai, nix, gato, gatobola, drago, dragoasinha, dragoraiox, dragovoo, susanoo, susanoogolpe, princesa, aldeao, aldea, orochi, orochiolhos, orochibebe, pinguim, fenrir, fenrirquebra, fenrirferro, fenrircresce, fenrirdesconfia, fenrirpreso, tyr, tyrmao, odin, guerreiro, deusa, anao, anaob, kaioculos, kaiposte, nixcachecol |
 | Personagens de blocos | heroi, steve, sombra, zumbi, esqueleto, aldeao, golem, creeper, vaca, porco, galinha, abelha, phantom, dragao, ghast |
-| Objetos | predios, prediosvoam, prediosvoltam, vento, onda, setas, terratrava, terravolta, relogio, caudagolpe, kusanagi, atlas, terra, lua, balanca, ossada, ossocheio, ossooco, quetzal, girafa, besouro, arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama |
-| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim, espaco, nave, ilhaceu, nuvens, japao, aldeia, tempestade, cidade, polo |
+| Objetos | predios, prediosvoam, prediosvoltam, vento, onda, setas, terratrava, terravolta, relogio, caudagolpe, kusanagi, atlas, atlas2, solimplode, terraorbita, buracocidade, terragelo, relogiolento, solfrio, bigorna, calendario, terra, lua, balanca, ossada, ossocheio, ossooco, quetzal, girafa, besouro, arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama |
+| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim, espaco, nave, ilhaceu, nuvens, japao, aldeia, tempestade, cidade, polo, norte, forja, cidadegelo |
 | Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano, lancado, afunda e enrola (só o gato), abre, capota, cospe e espirra (só o dragão) |
 | Rostos (avatares e Animeverso) | feliz, triste, bravo, susto, sorrisao, choro, serio, desconfiado, dormindo, apaixonado, acorda (só gatos) |
 | Câmeras | geral, medio, perto, baixo, alto, cima, lateral, orbita, costas, ombro |
-| Efeitos | noite, tarde, chuva, neve, lava, terremoto, explosao, desaba, agua, chaolava, confete, glitch, branco, preto, vagalumes, fogo |
+| Efeitos | noite, tarde, chuva, neve, lava, terremoto, explosao, desaba, agua, chaolava, confete, glitch, branco, preto, vagalumes, fogo, apaga |
+
+Efeito sonoro na hora certa: `"sons": [["boom", 0.9], ["sino", 2.1, 0.5]]` na cena (nome, segundo dentro da cena, volume). Nomes: boom, metal, sino, tic, sopro, suga, rosnado.
+
+Narração do ElevenLabs: `narra.py` monta o par `.wav`/`.json` com o tempo real de cada palavra, e a legenda segue a voz.
 
 ## Licenças
 

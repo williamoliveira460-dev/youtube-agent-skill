@@ -1,0 +1,17 @@
+{
+  "titulo": "E se o SOL virasse um BURACO NEGRO agora?",
+  "descricao": "O Sol não vai virar buraco negro: ele não tem massa para isso. Mas e se virasse?",
+  "hashtags": ["espaco", "buraconegro", "ciencia"],
+  "jogo": "animeverso",
+  "cenas": [
+    { "fala": "E se o *Sol* virasse um *buraco negro* agora?", "lugar": "espaco", "camera": "geral", "atores": ["kaioculos -.72,2 e.95 g18 aponta", "nix .9,2.1 g-20 susto"], "objetos": ["solimplode 0,-1.2"], "texto": "VOCÊ TEM|8 MINUTOS", "sons": [["suga", 1.12], ["boom", 1.55]] },
+    { "fala": "Por *oito minutos*, você nem ia notar. É o tempo que a última *luz* leva pra chegar aqui.", "lugar": "cidade", "camera": "geral>medio:1", "atores": ["kaioculos -.7,1.5 g15 acena feliz", "nix .85,1.6 g-15 feliz"], "objetos": ["predios 0,0"] },
+    { "fala": "Aí o céu *apaga*. No meio do dia, só estrelas. Até a *Lua* some.", "lugar": "cidade", "camera": "geral>baixo:1", "atores": ["kaioculos -.8,1.4 g165 susto", "nix .9,1.5 g-165 susto"], "objetos": ["predios 0,0", "lua 1.3,-14 h8.6 e1.5 some @.86"], "efeitos": ["apaga"], "sons": [["suga", 0.4], ["boom", 0.86, 0.6]] },
+    { "fala": "Agora ele engole a *Terra*, né? *Não!*", "voz": "Agora ele engole a Terra, né? Não!", "lugar": "cidade", "camera": "geral", "atores": ["kaiposte -.2,1.2 susto", "nix 1.3,2.5 g-25 desconfiado"], "objetos": ["predios 0,-1.5"], "efeitos": ["noite"], "sons": [["sopro", 0], ["sopro", 0.6], ["sopro", 1.2], ["boom", 2.3, 0.5]] },
+    { "fala": "A massa é a *mesma*, então a gravidade aqui também é. A Terra continua *girando* no mesmo lugar.", "lugar": "espaco", "camera": "medio:o1", "objetos": ["terraorbita 0,0"], "sons": [["sopro", 0.2, 0.6]] },
+    { "fala": "Só que o Sol inteiro agora tem *seis quilômetros*. Cabe dentro de uma *cidade*.", "lugar": "cidade", "camera": "geral", "atores": ["kai -1.1,2.4 g160 susto", "nix 1.1,2.5 g-160 susto"], "objetos": ["predios 0,0", "buracocidade 0,-.6"], "efeitos": ["noite"], "sons": [["sopro", 0], ["sino", 1.9]] },
+    { "fala": "O problema é o *frio*.", "lugar": "cidadegelo", "camera": "geral:1", "atores": ["kai -.55,1.6 g12 treme triste", "nixcachecol .75,1.7 g-15"], "objetos": ["predios 0,0"], "efeitos": ["noite", "neve"], "sons": [["sopro", 0], ["sopro", 0.8]] },
+    { "fala": "Em mais ou menos uma *semana*, a média do planeta cai abaixo de *zero*.", "lugar": "espaco", "camera": "medio:o1", "objetos": ["terragelo 0,0"], "contador": [15, -4, "MÉDIA °C"], "sons": [["sopro", 0.4], ["sopro", 1.6]] },
+    { "fala": "E o mais *assustador*? Se isso aconteceu há *sete minutos*... você ainda *não sabe*.", "lugar": "cidade", "camera": "medio:o2>geral", "atores": ["nixcachecol 1.35,1.1 g-12 susto", "kaioculos -1.6,.8 g18"], "objetos": ["predios 0,-1", "relogiolento 0,.4 e.95"], "sons": [["tic", 0], ["tic", 0.5], ["tic", 1], ["tic", 1.5], ["tic", 2], ["tic", 2.5], ["tic", 3], ["tic", 3.5], ["tic", 4], ["tic", 4.5], ["tic", 5]] }
+  ]
+}
