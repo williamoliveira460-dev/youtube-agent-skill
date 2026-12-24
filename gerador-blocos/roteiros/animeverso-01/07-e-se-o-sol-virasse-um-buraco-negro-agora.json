@@ -3,6 +3,7 @@
   "descricao": "O Sol não vai virar buraco negro: ele não tem massa para isso. Mas e se virasse?",
   "hashtags": ["espaco", "buraconegro", "ciencia"],
   "jogo": "animeverso",
+  "filme": "buraconegro",
   "cenas": [
     { "fala": "E se o *Sol* virasse um *buraco negro* agora?", "lugar": "espaco", "camera": "geral", "atores": ["kaioculos -.72,2 e.95 g18 aponta", "nix .9,2.1 g-20 susto"], "objetos": ["solimplode 0,-1.2"], "texto": "VOCÊ TEM|8 MINUTOS", "sons": [["suga", 1.12], ["boom", 1.55]] },
     { "fala": "Por *oito minutos*, você nem ia notar. É o tempo que a última *luz* leva pra chegar aqui.", "lugar": "cidade", "camera": "geral>medio:1", "atores": ["kaioculos -.7,1.5 g15 acena feliz", "nix .85,1.6 g-15 feliz"], "objetos": ["predios 0,0"] },

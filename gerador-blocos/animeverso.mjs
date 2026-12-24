@@ -329,3 +329,5 @@ export const ESPACO = {
 { const c = cidade({ grupo, peca, caixa, esf, cap, cil, cone, luz, tom, memo, fofo, mapaTerra, ceuEstrelado }); Object.assign(COISAS, c.COISAS); Object.assign(ESPACO, c.LUGARES); Object.assign(ANIMES, c.ANIMES) }
 // Fenrir, deuses, anões, Sol e buraco negro, em norte.mjs
 { const c = norte({ grupo, peca, caixa, esf, cap, cil, cone, luz, tom, memo, fofo, mapaTerra, ceuEstrelado, japones, kai, nix, vara, pinheiro, COISAS, ESPACO }); Object.assign(COISAS, c.COISAS); Object.assign(ESPACO, c.LUGARES); Object.assign(ANIMES, c.ANIMES) }
+// Ferramentas de desenho para os filmes
+export { grupo, peca, tom, luz, esf, cap, cil, cone, mascara };

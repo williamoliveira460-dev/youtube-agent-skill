@@ -97,7 +97,7 @@ export default function filme({ W, H, cenas }) {
     const transito = (t, v = 5) => CAR.forEach(g => { g.visible = true; const s = g.dir ? -1 : 1; g.position.set(g.b[0] + s * t * v, g.b[1], g.b[2]); g.rotation.set(0, g.dir, 0) });
     const destrocos = (q, cx, alc, s = 1) => { DE.visible = true; DE.d.forEach((d, i) => { const v = Math.max(0, q - d[4] * .7); poe(DE, i, cx + (d[0] - .5) * alc + s * (14 + d[1] * 20) * v, .2 + d[2] * 16 * Math.min(1, v * 3) + (2 + d[3] * 7) * v - 3 * v * v, (d[1] - .5) * 24, v > 0 ? [.15 + d[3] ** 3 * 1.5, .15 + d[1] ** 2 * 1.4, .2 + d[2] ** 2 * 1.6] : .0001, v * 7 * d[0], v * 6 * d[1], v * 8) }); DE.instanceMatrix.needsUpdate = true };
     const riscos = (t, vel, x0, x1, op = .5, y0 = .4, y1 = 14, lz = 13) => { RI.visible = true; RI.material.opacity = op; RI.d.forEach((d, i) => poe(RI, i, mix(x0, x1, (d[0] + t * vel * (.7 + d[1] * .6)) % 1), mix(y0, y1, d[1]), (d[2] - .5) * 2 * lz, [5 + d[1] * 9, 1, 1])); RI.instanceMatrix.needsUpdate = true };
-    return { S, L, sky, K, N, base, inteiro, quebra, ruina, pedacos, solta, pende, transito, destrocos, riscos, CAR, PALM, LAMP, po, go, mor, relogio, SOL, DE, poe, contra, HOR, rosto };
+    return { S, L, sky, K, N, base, inteiro, quebra, ruina, pedacos, solta, pende, transito, destrocos, riscos, CAR, PALM, LAMP, po, go, mor, relogio, SOL, DE, poe, contra, HOR, rosto, P, mar };
   })();
 
   // ================= ESPAÇO =================
@@ -231,5 +231,5 @@ export default function filme({ W, H, cenas }) {
   // visibilidade de quem aparece só em alguns planos
   for (const p of planos) { const f = p.faz; p.faz = (t, u, k) => { E.K.visible = E.N.visible = Q.N.visible = true; return f(t, u, k) } }
   { const p = planos.find(p => p.a === 23.42), f = p.faz; p.faz = (...x) => { const r = f(...x); Q.N.visible = false; return r } } { const p = planos.find(p => p.a === 24.939), f = p.faz; p.faz = (...x) => { const r = f(...x); E.K.visible = E.N.visible = false; return r } }
-  return { planos, tela: txt, tempo };
+  return { planos, tela: txt, tempo, C, E, cam };
 }

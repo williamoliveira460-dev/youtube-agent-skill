@@ -3,6 +3,7 @@
   "descricao": "O mito nórdico de Fenrir e Tyr, e por que ele está no nome da terça-feira.",
   "hashtags": ["mitologia", "vikings", "lendas"],
   "jogo": "animeverso",
+  "filme": "fenrir",
   "cenas": [
     { "fala": "*Nenhuma corrente* do mundo segurava esse lobo. Então os deuses usaram uma *fita*.", "lugar": "norte", "camera": "geral>baixo:1", "atores": ["fenrirquebra 0,-1 e1.9 g8"], "efeitos": ["noite", "neve"], "texto": "O PREÇO FOI|UMA MÃO", "sons": [["metal", 0.95], ["boom", 0.95, 0.8], ["rosnado", 1.2, 0.8]] },
     { "fala": "*Fenrir* era filho de Loki, e crescia todo dia. Os deuses vikings ficaram com *medo*.", "lugar": "norte", "camera": "geral:1", "atores": ["fenrircresce 0,-2 e1.5 g-6", "odin -1.75,1.7 g150 susto", "deusa 2,1.9 g-150 susto"], "objetos": ["solfrio -4.2,-22 h5.6 e3.7"], "efeitos": ["neve"], "sons": [["rosnado", 3.6, 0.9]] },
