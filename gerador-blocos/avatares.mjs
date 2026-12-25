@@ -47,6 +47,7 @@ const CAB = {
 };
 const D = {
   leo: { pele: '#c98f62', cab: ['cachos', '#2f1d14'], cor: '#4a90e8', est: 'listras', calca: '#1f2a55', pe: '#ff6a2a', moch: '#ffc928' },
+  leo27: { pele: '#b98a68', cab: ['cachos', '#1c120d'], cor: '#2c3560', est: 'listras', calca: '#15182c', pe: '#7a3418', moch: '#9a7a1c' },
   noob: { pele: '#ffd93b', cor: '#1f6fe0', calca: '#6cc03c', pe: '#6cc03c' },
   bia: { pele: '#f3c9a5', cab: ['longo', '#ff5fa2'], cor: '#8a4fe0', est: 'coracao', calca: '#ffffff', pe: '#ff5fa2' },
   bacon: { pele: '#eec39a', cab: ['bacon', '#8a4a22', '#c98238'], cor: '#2b2b33', est: 'moleton', calca: '#2b2b33', pe: '#ffffff' },

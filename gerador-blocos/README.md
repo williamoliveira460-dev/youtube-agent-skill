@@ -57,6 +57,8 @@ O vídeo sai em `saida/NOME/`. No fim, o programa mostra o título e a descriç�
 | `fala` | O que a voz diz. `*palavra*` fica vermelha na legenda. |
 | `narracao` | Opcional, no roteiro (fora das cenas). Pasta com `01.mp3`, `02.mp3`..., uma fala gravada por cena. Substitui a voz do Piper. |
 | `voz` | Opcional. A mesma fala escrita como se pronuncia, para corrigir palavras em inglês. |
+| `pausa` | Opcional. Segundos de silêncio depois da fala. |
+| `mudo` | Cena sem `fala`: a duração em segundos. |
 | `camera` | `geral>perto:2` começa aberta e corta para o rosto do 2º ator. `:o1` mira o 1º objeto. |
 | `coracoes` | `5` fixo, ou `[10, 4]` para cair durante a cena. |
 | `contador` | `[1000000, 0, "ROBUX"]` |
@@ -66,14 +68,14 @@ O vídeo sai em `saida/NOME/`. No fim, o programa mostra o título e a descriç�
 
 | Lista | Opções |
 |---|---|
-| Avatares (estilo Roblox) | leo, noob, bia, bacon, rico, aluno, prof, diretor, dino, bebe, policial, vizinha |
+| Avatares (estilo Roblox) | leo, noob, bia, bacon, rico, aluno, prof, diretor, dino, bebe, policial, vizinha, leo27 (o leo do futuro) |
 | Personagens de blocos | heroi, steve, sombra, zumbi, esqueleto, aldeao, golem, creeper, vaca, porco, galinha, abelha, phantom, dragao, ghast |
-| Objetos | arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama, ovo, cerca, lampiao |
-| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim |
-| Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano, cospe (só o dragão: fogo pela boca) |
+| Objetos | arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama, ovo, cerca, lampiao, celular (texto TRAVA, HORAS, CERTO, CALENDARIO, RELOGIO ou ABRIR), dedo, etiqueta |
+| Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim, mapa |
+| Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano, cospe (só o dragão: fogo pela boca), vira (de costas para a frente) |
 | Rostos (só avatares) | feliz, triste, bravo, susto, sorrisao, choro, serio, desconfiado, dormindo, apaixonado |
 | Câmeras | geral, medio, perto, baixo, alto, cima, lateral, orbita, costas, ombro |
-| Efeitos | noite, tarde, chuva, neve, lava, terremoto, explosao, desaba, agua, chaolava, confete, glitch, branco, preto, vagalumes, fogo |
+| Efeitos | noite, tarde, chuva, neve, lava, terremoto, explosao, desaba, agua, chaolava, confete, glitch, branco, preto, vagalumes, fogo, foto, susto |
 
 ## Licenças
 
