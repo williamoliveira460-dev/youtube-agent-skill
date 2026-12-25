@@ -1,0 +1,19 @@
+{
+  "titulo": "E se TODO BAÚ do Minecraft tivesse uma ESCOLHA?",
+  "descricao": "Ficar rico agora, ou sobreviver à noite?",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se todo baú do Minecraft te desse uma *escolha*?", "lugar": "campo", "camera": "geral>perto:o1", "atores": ["heroi -1.4,.2 g60"], "objetos": ["bau .6,0", "interroga .6,0 h1.1 e.8"], "coracoes": 10},
+    {"fala": "Primeiro baú: dez diamantes, ou *um* pão?", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,1 g180"], "objetos": ["diamante -1.3,-.6 surge", "bloco 1.3,-.6 e.6 #d9a04a surge @.3"], "coracoes": 10},
+    {"fala": "Todo mundo pega o *diamante*. Você também.", "lugar": "campo", "camera": "medio", "atores": ["heroi 0,0 comemora"], "objetos": ["diamante 1.2,0"], "coracoes": 10},
+    {"fala": "Três horas depois, a *fome* chega.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0 treme"], "efeitos": ["tarde"], "coracoes": [10, 5]},
+    {"fala": "Segundo baú: uma espada, ou uma *cama*?", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,1 g180"], "objetos": ["bloco -1.3,-.6 e.6 #4ff0e6 surge", "cama 1.3,-.8 surge @.3"], "efeitos": ["tarde"], "coracoes": 5},
+    {"fala": "Você pega a *espada*. E a noite cai.", "lugar": "campo", "camera": "geral>baixo:2", "atores": ["heroi 0,1 treme", "zumbi -1.8,-1.4 anda", "esqueleto 0,-2 anda", "creeper 1.8,-1.4 anda"], "efeitos": ["noite"], "coracoes": [5, 1]},
+    {"fala": "Um coração. E um *último* baú.", "lugar": "caverna", "camera": "geral>perto:o1", "atores": ["heroi -1.4,.2 treme g60"], "objetos": ["bau .6,-.2"], "coracoes": 1},
+    {"fala": "Dentro: voltar ao *começo*, ou abrir a porta preta.", "lugar": "caverna", "camera": "geral", "atores": ["heroi 0,1.4 g180"], "objetos": ["cama -1.7,-.8", "porta 1.5,-1.4 #111111"], "coracoes": 1},
+    {"fala": "Quem volta ao começo, *esquece* tudo.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0"], "efeitos": ["branco"], "coracoes": 10},
+    {"fala": "Será que é a sua *primeira* vez aqui?", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi -1.4,.2 g60"], "objetos": ["bau .6,0", "interroga .6,0 h1.1 e.8"], "coracoes": 10},
+    {"fala": "Porta preta, ou *começo*?", "lugar": "caverna", "camera": "geral>costas", "atores": ["heroi -.9,1.2 g180"], "objetos": ["porta .5,-1.4 #111111"], "coracoes": 1}
+  ]
+}

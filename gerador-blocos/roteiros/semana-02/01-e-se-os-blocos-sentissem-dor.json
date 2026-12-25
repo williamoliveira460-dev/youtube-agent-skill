@@ -1,0 +1,19 @@
+{
+  "titulo": "E se os BLOCOS sentissem dor?",
+  "descricao": "Você já quebrou quantos blocos hoje?",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se os blocos do Minecraft sentissem *dor*?", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0 soca g60"], "objetos": ["bloco 1,.5 #6cbc4a treme"]},
+    {"fala": "Você dá o primeiro soco, e o bloco faz: *ai*.", "lugar": "campo", "camera": "perto:o1>perto:1", "atores": ["heroi -1,0 treme g70"], "objetos": ["bloco .8,0 #8a6040 treme", "exclama .8,0 h1.9"]},
+    {"fala": "Aí você olha para a sua casa. São *quinhentos* blocos.", "lugar": "vila", "camera": "geral>costas", "atores": ["heroi 0,1.6 g180"], "objetos": ["casa 0,-3 treme"], "contador": [0, 500, "BLOCOS"]},
+    {"fala": "E a sua picareta vira o maior *vilão* do mundo.", "lugar": "caverna", "camera": "baixo>geral", "atores": ["heroi 0,.4 soca"], "objetos": ["bloco -1.4,-1 #7c7c80 treme", "bloco 1.4,-1 #7c7c80 treme"]},
+    {"fala": "Então você promete: nunca mais *quebro* nada.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0"]},
+    {"fala": "Dorme na chuva. Sem casa. Sem *porta*.", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0 senta"], "efeitos": ["chuva", "noite"], "coracoes": [10, 5]},
+    {"fala": "Os monstros chegam, e você *não* se esconde.", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,.8 treme", "zumbi -1.8,-1.4 anda", "esqueleto 1.8,-1.4 anda"], "efeitos": ["chuva", "noite"], "coracoes": [5, 2]},
+    {"fala": "Aí o chão começa a se *mexer*.", "lugar": "campo", "camera": "baixo>geral", "atores": ["heroi 0,0 treme"], "objetos": ["bloco -1.4,.2 #6cbc4a surge @.2", "bloco 1.4,.2 #6cbc4a surge @.4", "bloco 0,-1.4 #6cbc4a surge @.6"], "efeitos": ["noite", "terremoto"], "coracoes": 2},
+    {"fala": "Bloco por bloco, eles fazem uma casa em *volta* de você.", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,0 pula"], "objetos": ["bloco -1.5,-0.4 h0 #6cbc4a surge @0.10", "bloco -1.2,-1.4 h0 #6cbc4a surge @0.13", "bloco 0,-1.4 h0 #6cbc4a surge @0.16", "bloco 1.2,-1.4 h0 #6cbc4a surge @0.19", "bloco 1.5,-0.4 h0 #6cbc4a surge @0.22", "bloco -1.5,-0.4 h1 #6cbc4a surge @0.20", "bloco -1.2,-1.4 h1 #6cbc4a surge @0.23", "bloco 0,-1.4 h1 #6cbc4a surge @0.26", "bloco 1.2,-1.4 h1 #6cbc4a surge @0.29", "bloco 1.5,-0.4 h1 #6cbc4a surge @0.32", "bloco -1.5,-0.4 h2 #6cbc4a surge @0.30", "bloco -1.2,-1.4 h2 #6cbc4a surge @0.33", "bloco 0,-1.4 h2 #6cbc4a surge @0.36", "bloco 1.2,-1.4 h2 #6cbc4a surge @0.39", "bloco 1.5,-0.4 h2 #6cbc4a surge @0.42", "bloco 0,-.9 h3 e2.6 #6cbc4a surge @.7"], "efeitos": ["noite", "vagalumes"], "coracoes": [2, 10]},
+    {"fala": "Porque você foi o *único* que perguntou.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0"], "efeitos": ["vagalumes", "tarde"], "coracoes": 10},
+    {"fala": "E você, já pediu *desculpa* para a sua casa?", "lugar": "vila", "camera": "geral>perto", "atores": ["heroi 0,0 acena"], "objetos": ["casa 0,-4"]}
+  ]
+}

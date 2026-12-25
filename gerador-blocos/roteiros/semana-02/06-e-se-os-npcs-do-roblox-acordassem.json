@@ -1,0 +1,20 @@
+{
+  "titulo": "E se os NPCs do Roblox ACORDASSEM?",
+  "descricao": "O vendedor da loja lembra de você. De todas as vezes.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Eu trabalho numa loja do Roblox. Eu sou um *NPC*.", "lugar": "rua", "camera": "geral>perto", "atores": ["vizinha 0,0 serio"], "objetos": ["mesa 0,.9", "placa 2,-1 \"LOJA\""]},
+    {"fala": "Eu só sei falar uma frase: *bem-vindo*, jogador.", "lugar": "rua", "camera": "medio", "atores": ["vizinha 0,0 acena feliz"], "objetos": ["mesa 0,.9"]},
+    {"fala": "Eu falei isso *um milhão* de vezes.", "lugar": "rua", "camera": "perto", "atores": ["vizinha 0,0 serio"], "contador": [1, 1000000, ""]},
+    {"fala": "Até que um menino parou, e perguntou o meu *nome*.", "lugar": "rua", "camera": "ombro>perto:1", "atores": ["leo -.9,1 feliz g140", "vizinha .5,-.6 susto g-40"]},
+    {"fala": "*Ninguém* nunca tinha perguntado.", "lugar": "rua", "camera": "perto", "atores": ["vizinha 0,0 susto"]},
+    {"fala": "E, pela primeira vez, eu falei *outra* coisa.", "lugar": "rua", "camera": "geral>perto:1", "atores": ["vizinha -.9,0 feliz g50", "leo .9,0 susto g-50"]},
+    {"fala": "Eu disse: eu não *tenho*.", "lugar": "rua", "camera": "perto", "atores": ["vizinha 0,0 triste"], "efeitos": ["tarde"]},
+    {"fala": "Ele pensou, e falou: então vai ser *Sol*.", "lugar": "rua", "camera": "ombro>perto:2", "atores": ["vizinha -.9,.8 susto g140", "leo .5,-.6 feliz g-40"], "efeitos": ["tarde"]},
+    {"fala": "No dia seguinte, os outros NPCs quiseram *nomes* também.", "lugar": "rua", "camera": "geral", "atores": ["vizinha 0,-1 feliz", "policial -1.9,0 pula feliz", "diretor 1.9,0 pula feliz"]},
+    {"fala": "Mas aí veio a *atualização*.", "lugar": "rua", "camera": "geral>perto", "atores": ["vizinha 0,0 susto"], "efeitos": ["glitch", "preto"], "texto": "REINICIANDO..."},
+    {"fala": "*Bem-vindo*, jogador.", "lugar": "rua", "camera": "medio>perto", "atores": ["vizinha 0,0 acena serio"], "objetos": ["mesa 0,.9"]},
+    {"fala": "O menino voltou, triste. E eu falei baixinho: oi, eu sou a *Sol*.", "lugar": "rua", "camera": "ombro>perto:2", "atores": ["leo -.9,1 choro g140", "vizinha .5,-.6 feliz g-40"], "objetos": ["flor 1.4,0"], "efeitos": ["tarde"]}
+  ]
+}
