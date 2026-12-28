@@ -99,6 +99,19 @@ export const OBJETOS = {
     m(new T.CylinderGeometry(.52, .16, .72, 28), 1.08); m(new T.TorusGeometry(.52, .05, 10, 28), 1.44).rotation.x = Math.PI / 2;
     for (const s of [-1, 1]) m(new T.TorusGeometry(.22, .055, 10, 22), 1.18, s * .56);
   }),
+  // semáforo: a cor escolhe a luz acesa (#ff3b3b vermelho, #ffd23f amarelo, #3bd16f verde)
+  semaforo: N((g, o) => {
+    const c = new T.Color(o.cor || '#ffd23f'), h = c.getHSL({}).h, liga = h < .08 || h > .9 ? 0 : h < .2 ? 1 : 2, p = x => new T.MeshStandardMaterial({ color: x, roughness: .55 });
+    const poste = new T.Mesh(new T.CylinderGeometry(.09, .13, 1.5, 16), p('#3b3f4d')); poste.position.y = .75; poste.castShadow = true; g.add(poste);
+    box(g, .7, .16, .7, p('#2c2f3a'), 0, .08, 0); box(g, .82, 2.05, .5, p('#23262f'), 0, 2.45, 0); box(g, .94, .1, .6, p('#ffc929'), 0, 3.5, 0);
+    ['#ff3b3b', '#ffd23f', '#3bd16f'].forEach((x, i) => {
+      const y = 3.1 - i * .65, on = i === liga, k = new T.Mesh(new T.CylinderGeometry(.25, .25, .08, 28).rotateX(Math.PI / 2), on ? new T.MeshBasicMaterial({ color: x, toneMapped: false }) : new T.MeshBasicMaterial({ color: new T.Color(x).multiplyScalar(.16) }));
+      k.position.set(0, y, .27); g.add(k); box(g, .6, .06, .24, p('#15171d'), 0, y + .28, .34);
+      if (on) { const a = new T.Mesh(new T.CircleGeometry(.42, 32), new T.MeshBasicMaterial({ color: x, transparent: true, opacity: .28, depthWrite: false, toneMapped: false })); a.position.set(0, y, .5); g.add(a); const l = new T.PointLight(x, 1.2, 3, 2); l.position.set(0, y, 1.1); g.add(l) }
+    });
+  }),
+  trigo: N(g => { for (let i = 0; i < 9; i++) { const k = box(g, .1, 1.05, .1, i % 2 ? '#e3b93c' : '#c99a2a', (i % 3 - 1) * .15, .55, ((i / 3 | 0) - 1) * .15); k.rotation.set(((i / 3 | 0) - 1) * .22, 0, -(i % 3 - 1) * .22); box(g, .17, .34, .17, '#f2cf5a', (i % 3 - 1) * .27, 1.12, ((i / 3 | 0) - 1) * .27) } box(g, .56, .14, .56, '#8a5a2a', 0, .5, 0) }),
+  balde: N(g => { box(g, .62, .55, .62, '#c3c9d4', 0, .3, 0); box(g, .72, .1, .72, '#e4e8ef', 0, .58, 0); box(g, .54, .06, .54, L('#ffffff'), 0, .63, 0); for (const s of [-1, 1]) box(g, .06, .42, .06, '#8d94a3', s * .33, .82, 0); box(g, .72, .06, .06, '#8d94a3', 0, 1.02, 0) }),
   gema: N(g => {
     const o = new T.MeshStandardMaterial({ color: '#4ff0e6', flatShading: true, roughness: .15, metalness: .1, emissive: '#0c8f9a', emissiveIntensity: .45 });
     const a = new T.Mesh(new T.CylinderGeometry(.28, .48, .22, 8), o), b = new T.Mesh(new T.ConeGeometry(.48, .6, 8), o);
