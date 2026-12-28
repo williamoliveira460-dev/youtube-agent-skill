@@ -1,0 +1,18 @@
+{
+  "titulo": "E se o Minecraft tivesse GRAVIDADE de verdade?",
+  "descricao": "Quebrou um bloco? A árvore inteira cai em cima de você.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se o Minecraft tivesse *gravidade* de verdade?", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0 soca"], "objetos": ["arvore -2.4,-.6"], "coracoes": 10},
+    {"fala": "Você quebra um bloco, e a árvore *inteira* cai.", "lugar": "campo", "camera": "geral>baixo", "atores": ["heroi 1.6,.6 corre >4,1.5"], "objetos": ["arvore -2.4,-1 tomba"], "coracoes": 10},
+    {"fala": "Bem em cima da sua casa.", "lugar": "vila", "camera": "geral", "atores": ["heroi 0,2.4 treme g180"], "objetos": ["arvore -4.5,-3 tomba @.1", "casa 1.4,-4 quebra @.55"], "efeitos": ["terremoto"]},
+    {"fala": "Sua ponte sem pilar? Já era. E a *vaca* foi junto.", "lugar": "campo", "camera": "geral>medio:2", "atores": ["heroi -2,0 g90", "vaca 1.5,0 cai"], "coracoes": [10, 9]},
+    {"fala": "Aí você vai minerar, e acha um *diamante*.", "lugar": "caverna", "camera": "costas>perto:o1", "atores": ["heroi 0,1.2 anda g180"], "objetos": ["diamante 1.5,-1.4"]},
+    {"fala": "Quebra o bloco... e o teto começa a *tremer*.", "lugar": "caverna", "camera": "perto>geral", "atores": ["heroi 0,0 treme"], "objetos": ["diamante 1.4,-1 quebra"], "efeitos": ["terremoto"]},
+    {"fala": "Cada bloco que você tirou segurava a montanha.", "lugar": "caverna", "camera": "geral>baixo", "atores": ["heroi 0,1 corre >0,4"], "efeitos": ["desaba", "terremoto"], "coracoes": [9, 3]},
+    {"fala": "Você escapa por *um* coração.", "lugar": "campo", "camera": "perto>geral", "atores": ["heroi 0,0 dano"], "coracoes": [3, 1]},
+    {"fala": "Mas lembra que o End é uma *ilha flutuante*?", "lugar": "fim", "camera": "geral", "atores": ["heroi 0,2 g180"], "objetos": ["ilha 0,-6 h5 flutua"]},
+    {"fala": "Então agora... olha para *cima*.", "lugar": "campo", "camera": "baixo>perto", "atores": ["heroi 0,0 treme"], "objetos": ["ilha 0,-5 h11"], "efeitos": ["terremoto", "preto"], "coracoes": 1}
+  ]
+}

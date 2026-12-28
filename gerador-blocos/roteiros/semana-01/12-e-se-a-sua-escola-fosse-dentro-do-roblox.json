@@ -1,0 +1,20 @@
+{
+  "titulo": "E se a sua ESCOLA fosse dentro do Roblox?",
+  "descricao": "Para chegar na sala, tem que passar no obby.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Primeiro dia na escola do *Roblox*.", "lugar": "escola", "camera": "costas>perto", "atores": ["aluno 0,1 feliz g180"]},
+    {"fala": "Para chegar na sala, tem que passar no *obby*.", "lugar": "obby", "camera": "geral>perto", "atores": ["aluno -1,0 pula susto", "bia 1,-.4 pula feliz"]},
+    {"fala": "Atrasou? *Caiu*.", "lugar": "obby", "camera": "medio", "atores": ["bacon 0,0 desmonta susto @.25"]},
+    {"fala": "O professor de história é um *dinossauro*.", "lugar": "sala", "camera": "geral>perto", "atores": ["dino 0,-2 serio"]},
+    {"fala": "Ele disse que *estava lá*.", "lugar": "sala", "camera": "perto", "atores": ["dino 0,-2 desconfiado"]},
+    {"fala": "Na prova, cada erro faz a *lava* subir.", "lugar": "sala", "camera": "geral>perto:1", "atores": ["aluno 0,0 susto treme", "bia -1.7,-.4 choro", "bacon 1.7,-.4 susto"], "efeitos": ["chaolava"]},
+    {"fala": "Ninguém nunca tinha passado. *Nunca*.", "lugar": "corredor", "camera": "perto", "atores": ["diretor 0,0 serio"]},
+    {"fala": "Aí eu pensei: e se a gente se *ajudar*?", "lugar": "sala", "camera": "perto>geral", "atores": ["aluno 0,0 feliz", "bia -1.7,-.4 serio", "bacon 1.7,-.4 serio"]},
+    {"fala": "Um subiu no outro. E a turma *inteira* passou.", "lugar": "sala", "camera": "geral", "atores": ["aluno 0,0 comemora feliz h1.1", "bia -1.6,0 comemora feliz", "bacon 1.6,0 comemora feliz"], "objetos": ["mesa 0,0"], "efeitos": ["confete"]},
+    {"fala": "O diretor *sorriu*. Eu não gostei do sorriso.", "lugar": "corredor", "camera": "perto", "atores": ["diretor 0,0 sorrisao"]},
+    {"fala": "Ele abriu uma porta, e disse: *fase dois*.", "lugar": "corredor", "camera": "geral>costas", "atores": ["aluno 0,1.4 susto g180", "diretor 1.3,-1 aponta sorrisao g-60"], "objetos": ["porta 0,-2.4 #7a3aff"]},
+    {"fala": "Qual matéria seria a fase mais *difícil*?", "lugar": "escola", "camera": "perto", "atores": ["aluno 0,0 desconfiado"]}
+  ]
+}

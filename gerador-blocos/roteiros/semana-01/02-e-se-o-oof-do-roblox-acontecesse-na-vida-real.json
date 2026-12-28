@@ -1,0 +1,19 @@
+{
+  "titulo": "E se o OOF do Roblox acontecesse na VIDA REAL?",
+  "descricao": "Você bate o dedinho e desmonta inteiro. Mas tem um problema...",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "E se você *desmontasse* toda vez que se machucasse?", "lugar": "quarto", "camera": "geral>medio", "atores": ["leo 0,0 desmonta susto @.35"]},
+    {"fala": "Eu bati o dedinho na mesa, e *oof*. Virei pecinha.", "lugar": "quarto", "camera": "medio>perto:o1", "atores": ["leo -1,0 desmonta susto @.4"], "objetos": ["mesa .6,0"]},
+    {"fala": "Mas acordei na cama, *inteirinho*.", "lugar": "quarto", "camera": "perto>geral", "atores": ["leo 1,0 surge feliz"]},
+    {"fala": "Na escola, todo mundo descobriu a mesma coisa.", "lugar": "escola", "camera": "geral", "atores": ["leo -1.8,1 feliz pula", "bia 0,1 feliz pula", "aluno 1.8,1 feliz pula"]},
+    {"fala": "Prova de matemática? *Oof*. Todo mundo em casa.", "lugar": "sala", "camera": "geral>medio:1", "atores": ["aluno -1.6,0 desmonta feliz @.35", "bia 0,-.6 desmonta feliz @.45", "bacon 1.6,0 desmonta feliz @.55"]},
+    {"fala": "A professora ficou falando *sozinha*.", "lugar": "sala", "camera": "geral>perto", "atores": ["prof 0,-2 triste"]},
+    {"fala": "Era divertido, até o dia em que eu voltei *diferente*.", "lugar": "quarto", "camera": "geral>perto", "atores": ["bebe 0,0 surge susto"]},
+    {"fala": "Eu esqueci de *salvar* a minha vida.", "lugar": "quarto", "camera": "perto>alto", "atores": ["bebe 0,0 choro"], "objetos": ["placa -2,-1.6 \"ÚLTIMO SAVE:|3 ANOS\""]},
+    {"fala": "Voltei para o último checkpoint. E eu era um *bebê*.", "lugar": "rua", "camera": "geral>perto", "atores": ["bebe 0,0 choro", "vizinha 1.6,-.5 susto"]},
+    {"fala": "Agora todo dia eu olho para a mesa, e penso...", "lugar": "quarto", "camera": "costas>perto", "atores": ["bebe 0,.6 serio g180"], "objetos": ["mesa 0,-1.4"]},
+    {"fala": "Será que você já *salvou* hoje?", "lugar": "quarto", "camera": "perto", "atores": ["bebe 0,0 desconfiado"]}
+  ]
+}

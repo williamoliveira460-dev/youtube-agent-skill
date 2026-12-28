@@ -1,0 +1,19 @@
+{
+  "titulo": "E se você ficasse PRESO num obby?",
+  "descricao": "Mil fases. Um atalho. E alguém que avisou para não apertar.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Eu acordei *preso* dentro de um obby.", "lugar": "obby", "camera": "geral>perto", "atores": ["leo 0,0 susto"], "objetos": ["placa 2,-1.6 \"FASE 1|DE 1000\""]},
+    {"fala": "São *mil* fases. Só sai quem chega no final.", "lugar": "obby", "camera": "costas>alto", "atores": ["leo 0,.8 serio g180"]},
+    {"fala": "Na fase dez, eu estava rindo.", "lugar": "obby", "camera": "medio>perto", "atores": ["leo 0,0 pula feliz"], "texto": "FASE 10"},
+    {"fala": "Na fase cem, eu já sonhava com pulos.", "lugar": "obby", "camera": "baixo", "atores": ["leo 0,0 pula serio"], "texto": "FASE 100"},
+    {"fala": "Na quinhentos, encontrei *outro* jogador.", "lugar": "obby", "camera": "geral>perto:2", "atores": ["leo -1.4,.4 susto g70", "noob 1.2,-.6 serio g-60"], "texto": "FASE 500"},
+    {"fala": "Ele não se mexia. Só disse: não pega o *atalho*.", "lugar": "obby", "camera": "ombro>perto:2", "atores": ["leo -1.2,.6 desconfiado g70", "noob 1,-.4 triste g-60"], "efeitos": ["tarde"]},
+    {"fala": "Na fase novecentos e noventa e nove, apareceu um *botão*.", "lugar": "obby", "camera": "geral>perto:o1", "atores": ["leo -1.6,.4 susto g70"], "objetos": ["botao 1,-.5 \"PULAR PARA O FIM\""], "efeitos": ["tarde"]},
+    {"fala": "Eu estava tão cansado...", "lugar": "obby", "camera": "perto", "atores": ["leo 0,0 choro"], "efeitos": ["tarde"]},
+    {"fala": "Eu *apertei*.", "lugar": "obby", "camera": "medio>perto:o1", "atores": ["leo -.4,.2 aponta serio g90"], "objetos": ["botao 1.1,.2"], "efeitos": ["tarde", "branco"]},
+    {"fala": "E acordei na fase *um*.", "lugar": "obby", "camera": "geral>perto", "atores": ["leo 0,0 surge susto"], "objetos": ["placa 2,-1.6 \"FASE 1|DE 1000\""]},
+    {"fala": "Agora eu não me mexo mais. E você, *apertaria*?", "lugar": "obby", "camera": "perto", "atores": ["leo 0,0 serio"], "efeitos": ["noite"]}
+  ]
+}

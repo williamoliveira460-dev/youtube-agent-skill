@@ -1,0 +1,20 @@
+{
+  "titulo": "E se você só pudesse andar PARA TRÁS?",
+  "descricao": "Uma atualização bugada mudou tudo.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "Saiu uma atualização, e agora só dá para andar para *trás*.", "lugar": "rua", "camera": "geral", "atores": ["leo 0,-1 anda susto >0,2 g180"], "texto": "ATUALIZAÇÃO 2.0"},
+    {"fala": "Todo mundo batia em *tudo*.", "lugar": "rua", "camera": "geral", "atores": ["bia -1.6,0 dano susto", "bacon 0,.4 dano susto @.3", "rico 1.6,0 dano bravo @.5"]},
+    {"fala": "Na escola, a gente entrava de *costas*.", "lugar": "escola", "camera": "geral", "atores": ["leo -1.4,2 anda serio >-1,-2 g0", "aluno .6,2 anda serio >.6,-2 g0"]},
+    {"fala": "A professora ficou de frente para o *quadro* o ano inteiro.", "lugar": "sala", "camera": "geral", "atores": ["prof 0,-3 serio g180"]},
+    {"fala": "No obby, ninguém passava da *primeira* fase.", "lugar": "obby", "camera": "medio", "atores": ["bacon 0,0 desmonta susto @.35"], "objetos": ["placa 2,-1.4 \"FASE 1\""]},
+    {"fala": "Menos uma pessoa. O *Noob*.", "lugar": "obby", "camera": "geral>perto", "atores": ["noob 0,0 pula feliz g180"]},
+    {"fala": "Ele sempre jogou com o controle *invertido*.", "lugar": "quarto", "camera": "costas>perto", "atores": ["noob -1.6,-1.6 feliz g200"]},
+    {"fala": "Riram dele a vida *toda*.", "lugar": "corredor", "camera": "geral", "atores": ["noob 0,.8 triste", "bacon -1.5,-.8 sorrisao aponta", "rico 1.5,-.8 sorrisao aponta"]},
+    {"fala": "Agora ele era o único que sabia *andar*.", "lugar": "obby", "camera": "baixo", "atores": ["noob 0,0 comemora feliz"], "objetos": ["trofeu 1.4,-.4"], "efeitos": ["confete"]},
+    {"fala": "E, em vez de rir, ele *ensinou* todo mundo.", "lugar": "parque", "camera": "geral", "atores": ["noob 0,-1 aponta feliz", "leo -1.7,.6 feliz g150", "bia 1.7,.6 feliz g210"]},
+    {"fala": "No dia seguinte, *consertaram* o jogo.", "lugar": "rua", "camera": "geral>perto", "atores": ["leo 0,0 pula feliz"], "texto": "ATUALIZAÇÃO 2.1"},
+    {"fala": "Mas a gente ainda anda de costas, só para o Noob *rir*.", "lugar": "rua", "camera": "geral", "atores": ["noob -2,.4 feliz g60", "leo 0,-1 anda feliz >0,1.4 g180", "bia 1.6,-1 anda feliz >1.6,1.4 g180"], "efeitos": ["tarde"]}
+  ]
+}

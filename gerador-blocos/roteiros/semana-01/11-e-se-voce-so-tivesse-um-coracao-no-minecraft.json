@@ -1,0 +1,19 @@
+{
+  "titulo": "E se você só tivesse UM CORAÇÃO no Minecraft?",
+  "descricao": "Até a galinha dá medo. E é aí que fica interessante.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se você só tivesse *um coração* no Minecraft?", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,0 treme"], "coracoes": [10, 1]},
+    {"fala": "Pular de quatro blocos? *Acabou*.", "lugar": "campo", "camera": "baixo>medio", "atores": ["heroi 0,0 treme h3"], "objetos": ["bloco 0,0", "bloco 0,0 h1", "bloco 0,0 h2"], "coracoes": 1},
+    {"fala": "Você tem medo até de *galinha*.", "lugar": "campo", "camera": "geral>perto:2", "atores": ["heroi -1.4,0 treme g70", "galinha 1,0 g-60"], "coracoes": 1},
+    {"fala": "Vai que tem um *zumbi* em cima.", "lugar": "campo", "camera": "medio:2", "atores": ["heroi -2.2,.4 corre >-4,1", "galinha .4,0 g-30", "zumbi .4,0 h.95 e.5 g-30"], "coracoes": 1},
+    {"fala": "O cacto virou o seu maior *inimigo*.", "lugar": "campo", "camera": "lateral>perto:o1", "atores": ["heroi -1.8,.4 anda >1.6,1.2"], "objetos": ["cacto 0,-.4"], "coracoes": 1},
+    {"fala": "Mas, com medo de tudo, você faz tudo com *calma*.", "lugar": "vila", "camera": "medio>geral", "atores": ["heroi 0,0 soca"], "objetos": ["tocha -1.4,0", "bau 1.4,0"], "coracoes": 1},
+    {"fala": "E constrói o *melhor* mundo da sua vida.", "lugar": "vila", "camera": "geral", "atores": ["heroi 0,.6 comemora"], "objetos": ["trofeu 1.6,0", "flor -1.4,.6"], "texto": "DIA 200", "coracoes": 1},
+    {"fala": "Você sobe na torre, para ver tudo o que fez.", "lugar": "vila", "camera": "baixo>costas", "atores": ["heroi 0,0 h3 g180"], "objetos": ["bloco 0,0", "bloco 0,0 h1", "bloco 0,0 h2"], "efeitos": ["tarde"], "coracoes": 1},
+    {"fala": "E esquece de olhar para *trás*.", "lugar": "vila", "camera": "geral>perto:2", "atores": ["heroi 0,0 g180", "abelha .5,1.8 h1 g180"], "efeitos": ["tarde"], "coracoes": 1},
+    {"fala": "*Ai*.", "lugar": "vila", "camera": "medio", "atores": ["heroi 0,0 dano @.15", "abelha .9,.5 h1 g-120"], "efeitos": ["tarde"], "coracoes": [1, 0]},
+    {"fala": "O que ia acabar com você *primeiro*?", "lugar": "campo", "camera": "geral", "atores": ["heroi 0,0", "galinha -1.6,.3", "creeper 1.6,-.3"], "objetos": ["cacto 3,-1"]}
+  ]
+}

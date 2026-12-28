@@ -1,0 +1,20 @@
+{
+  "titulo": "E se TODO MUNDO TROCASSE de avatar por um dia?",
+  "descricao": "O Rico acordou noob. E o noob acordou rico.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "E se todo mundo *trocasse* de corpo por um dia?", "lugar": "rua", "camera": "geral", "atores": ["rico -1,0 susto", "noob 1,0 susto"], "efeitos": ["glitch"]},
+    {"fala": "O Rico acordou, olhou no espelho, e *gritou*.", "lugar": "quarto", "camera": "geral>perto", "atores": ["noob 0,0 susto treme"]},
+    {"fala": "Ele tinha virado um *noob*.", "lugar": "quarto", "camera": "perto", "atores": ["noob 0,0 choro"]},
+    {"fala": "E o noob acordou com uma *coroa*.", "lugar": "quarto", "camera": "geral>perto", "atores": ["rico 0,0 feliz pula"], "objetos": ["moeda -1.4,0 e.6", "moeda 1.4,0 e.6"]},
+    {"fala": "Na rua, ninguém *cumprimentava* o Rico.", "lugar": "rua", "camera": "geral", "atores": ["noob 0,.4 triste", "bia -1.8,-1 serio g180", "bacon 1.8,-1 serio g180"]},
+    {"fala": "Tentaram até *expulsar* ele da loja.", "lugar": "rua", "camera": "geral>perto:1", "atores": ["noob -1,.4 choro g50", "policial 1,0 aponta bravo g-60"], "objetos": ["placa 2.6,-1 \"SÓ VIP\""]},
+    {"fala": "Enquanto isso, o noob gastou *todos* os Robux.", "lugar": "rua", "camera": "geral>perto", "atores": ["rico 0,0 feliz comemora"], "contador": [1000000, 0, "ROBUX"]},
+    {"fala": "Mas não em coroa. Em *presente* para quem não tinha.", "lugar": "parque", "camera": "geral", "atores": ["rico 0,-.8 feliz aponta", "aluno -1.7,.2 feliz pula", "vizinha 1.7,.2 feliz pula"], "objetos": ["bau -.8,.7", "bau .8,.7"], "efeitos": ["confete"]},
+    {"fala": "Quando o dia acabou, eles *destrocaram*.", "lugar": "rua", "camera": "geral", "atores": ["rico -1,0 susto g40", "noob 1,0 feliz g-40"], "efeitos": ["noite", "branco"]},
+    {"fala": "O Rico tinha saldo *zero*. Eu achei que ele ia gritar.", "lugar": "rua", "camera": "perto:1", "atores": ["rico 0,0 serio"], "efeitos": ["noite"], "texto": "SALDO: 0"},
+    {"fala": "Mas todo mundo na rua *acenou* para ele.", "lugar": "rua", "camera": "geral>perto:1", "atores": ["rico 0,.8 choro", "bia -1.8,-.8 acena feliz", "bacon 0,-1.4 acena feliz", "aluno 1.8,-.8 acena feliz"], "efeitos": ["tarde"]},
+    {"fala": "Com quem *você* trocaria por um dia?", "lugar": "rua", "camera": "geral", "atores": ["rico -.9,0 feliz acena", "noob .9,0 feliz acena"]}
+  ]
+}

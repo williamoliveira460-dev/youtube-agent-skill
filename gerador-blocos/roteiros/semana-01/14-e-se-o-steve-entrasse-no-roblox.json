@@ -1,0 +1,20 @@
+{
+  "titulo": "E se o STEVE entrasse no ROBLOX?",
+  "descricao": "Todo mundo riu dele. Até o mapa bugar.",
+  "hashtags": ["shorts", "roblox", "minecraft", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "E se o *Steve* caísse dentro do Roblox?", "lugar": "rua", "camera": "geral>perto", "atores": ["steve 0,0 cai"]},
+    {"fala": "A primeira coisa que ele fez foi *socar* uma árvore.", "lugar": "parque", "camera": "geral", "atores": ["steve -.6,0 soca g90"], "objetos": ["bloco .7,-.2 #7a4a2a", "bloco .7,-.2 h1 #7a4a2a", "bloco .7,-.2 h2 e1.8 #57b83c"]},
+    {"fala": "Nada. Socou de novo. *Nada*.", "lugar": "parque", "camera": "perto", "atores": ["steve 0,0 soca"]},
+    {"fala": "Todo mundo começou a *rir*.", "lugar": "rua", "camera": "geral>perto:2", "atores": ["steve 0,.8 g180", "rico -1.8,-1 sorrisao aponta", "bia 0,-1.6 feliz", "bacon 1.8,-1 sorrisao"]},
+    {"fala": "No obby, ele caiu na *primeira* fase.", "lugar": "obby", "camera": "geral", "atores": ["steve 0,0 desmonta @.4"], "objetos": ["placa 2.2,-1.4 \"FASE 1\""]},
+    {"fala": "Aí o mapa *bugou*.", "lugar": "obby", "camera": "geral>perto:2", "atores": ["bia -1.4,0 susto", "rico 0,-.4 susto treme", "bacon 1.4,0 choro"], "efeitos": ["glitch", "terremoto"]},
+    {"fala": "A ponte sumiu, e o servidor inteiro ficou *preso*.", "lugar": "obby", "camera": "alto>perto:2", "atores": ["bia -1.4,0 choro", "rico 0,-.4 choro", "bacon 1.4,0 choro"]},
+    {"fala": "O Steve abriu a mochila, e colocou um bloco. Depois *outro*.", "lugar": "obby", "camera": "geral>costas", "atores": ["steve 0,1 soca g180"], "objetos": ["bloco 0,-1 surge @.1", "bloco 0,-2 surge @.35", "bloco 0,-3 surge @.6"]},
+    {"fala": "Ele fez uma ponte de *terra*. E salvou todo mundo.", "lugar": "obby", "camera": "geral", "atores": ["steve 0,0 comemora", "bia -1.6,-.2 comemora feliz", "rico 1.6,-.2 comemora apaixonado"], "efeitos": ["confete"]},
+    {"fala": "Ele voltou para casa pelo portal.", "lugar": "rua", "camera": "geral", "atores": ["steve 0,1 anda >0,-2", "bia 2,.6 acena triste"], "objetos": ["portal 0,-2.6"], "efeitos": ["tarde"]},
+    {"fala": "Mas alguém foi *atrás* dele.", "lugar": "rua", "camera": "geral>costas", "atores": ["noob 0,2 corre sorrisao >0,-1.6"], "objetos": ["portal 0,-2.6"], "efeitos": ["tarde"]},
+    {"fala": "Quer ver um noob no *Minecraft*?", "lugar": "campo", "camera": "geral>perto", "atores": ["noob 0,0 cai susto"], "objetos": ["flor 1,.4"]}
+  ]
+}

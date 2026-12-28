@@ -1,0 +1,20 @@
+{
+  "titulo": "E se todos os ROBUX sumissem?",
+  "descricao": "Quem tinha tudo perdeu. E um noob ficou com o último.",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "E se todos os Robux do mundo *sumissem* agora?", "lugar": "rua", "camera": "geral>perto", "atores": ["rico 0,0 susto"], "contador": [1000000, 0, "ROBUX"]},
+    {"fala": "O Rico tinha tudo. Coroa, terno, a casa *inteira*.", "lugar": "rua", "camera": "medio>baixo", "atores": ["rico 0,0 sorrisao comemora"], "objetos": ["moeda -1.4,.2 e.6", "moeda 1.4,.2 e.6"]},
+    {"fala": "Em um segundo, ficou com *nada*.", "lugar": "rua", "camera": "geral>perto", "atores": ["rico 0,0 choro"], "objetos": ["moeda -1.4,.2 e.6 some @.2", "moeda 1.4,.2 e.6 some @.4"], "contador": [9999, 0, "SALDO"]},
+    {"fala": "As skins caras sumiram, e todo mundo virou *noob*.", "lugar": "parque", "camera": "geral", "atores": ["noob -1.9,0 surge susto", "noob 0,-.5 surge susto @.2", "noob 1.9,0 surge susto @.4"]},
+    {"fala": "Ninguém mais sabia quem era rico.", "lugar": "parque", "camera": "perto:1>geral", "atores": ["noob -1,0 desconfiado g50", "noob 1,0 desconfiado g-50"]},
+    {"fala": "Só que tinha um noob que *nunca* teve nada.", "lugar": "obby", "camera": "geral>perto", "atores": ["noob 0,0 feliz pula"]},
+    {"fala": "Ele continuou jogando igual, e ainda *ajudava* os outros.", "lugar": "obby", "camera": "geral", "atores": ["noob -.9,0 aponta feliz g50", "bacon 1.1,0 pula feliz"]},
+    {"fala": "Pela primeira vez, ele era o *melhor* do servidor.", "lugar": "obby", "camera": "baixo", "atores": ["noob 0,0 comemora feliz"], "objetos": ["trofeu 1.4,-.4 surge"], "efeitos": ["confete"]},
+    {"fala": "Até que, na conta dele, apareceu *um* Robux.", "lugar": "quarto", "camera": "perto:o1>perto:1", "atores": ["noob -1.2,0 susto g50"], "objetos": ["tela 1,-1 e.75 \"SALDO: 1\" surge"]},
+    {"fala": "O *último* do mundo.", "lugar": "quarto", "camera": "geral", "atores": ["noob 0,.4 susto"], "objetos": ["moeda -1.3,0 e.6 surge"]},
+    {"fala": "E todo mundo *viu*.", "lugar": "rua", "camera": "geral>costas", "atores": ["noob 0,1.4 susto", "rico -2,-1.4 sorrisao", "bacon 0,-2 sorrisao", "bia 2,-1.4 sorrisao"], "efeitos": ["noite"]},
+    {"fala": "Você gastaria, ou *guardaria*?", "lugar": "rua", "camera": "perto", "atores": ["noob 0,0 desconfiado"], "efeitos": ["noite"]}
+  ]
+}

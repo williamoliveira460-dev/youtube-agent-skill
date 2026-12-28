@@ -1,0 +1,19 @@
+{
+  "titulo": "E se CHOVESSE LAVA no Minecraft?",
+  "descricao": "Sua casa é de madeira? Você tem dez segundos.",
+  "hashtags": ["shorts", "minecraft", "animacao"],
+  "jogo": "minecraft",
+  "cenas": [
+    {"fala": "E se chovesse *lava* no Minecraft?", "lugar": "campo", "camera": "geral>baixo", "atores": ["heroi 0,0 treme"], "efeitos": ["lava"], "coracoes": 10},
+    {"fala": "Sua casa é de madeira? Você tem *dez segundos*.", "lugar": "vila", "camera": "geral>medio:o1", "atores": ["heroi 1.8,2 corre >4,3"], "objetos": ["casa -.6,-3", "fogo -1.4,-.6 surge", "fogo .6,-.6 surge @.3"], "efeitos": ["lava"], "contador": [10, 0, ""]},
+    {"fala": "Uma gota só já tira *metade* da sua vida.", "lugar": "campo", "camera": "medio>perto", "atores": ["heroi 0,0 dano @.2"], "efeitos": ["lava"], "coracoes": [10, 5]},
+    {"fala": "Os bichos correm todos para o *mar*.", "lugar": "campo", "camera": "geral", "atores": ["vaca -2,0 corre >1,1", "porco -.6,-1 corre >2.6,0", "galinha 0,1 corre >3,2"], "efeitos": ["lava", "agua"]},
+    {"fala": "Só que lava com água vira *pedra*. O mar começa a fechar.", "lugar": "campo", "camera": "alto", "atores": ["heroi 0,1"], "objetos": ["bloco -1.4,-1 #2b2142 surge", "bloco 0,-1.4 #2b2142 surge @.3", "bloco 1.4,-1 #2b2142 surge @.5"], "efeitos": ["lava", "agua"], "coracoes": 5},
+    {"fala": "Você se tranca na *obsidiana*, e espera.", "lugar": "campo", "camera": "geral>perto", "atores": ["heroi 0,-.2 senta"], "objetos": ["abrigo 0,-.4"], "efeitos": ["lava"], "coracoes": 5},
+    {"fala": "Um dia. Dois dias. *Dez dias*.", "lugar": "campo", "camera": "perto", "atores": ["heroi 0,0 treme"], "efeitos": ["lava", "preto"], "coracoes": [5, 2]},
+    {"fala": "Quando você abre a porta, tá tudo *vermelho*.", "lugar": "nether", "camera": "costas>geral", "atores": ["heroi 0,1 g180"], "coracoes": 2},
+    {"fala": "E um *Ghast* passa no céu.", "lugar": "nether", "camera": "baixo>perto:2", "atores": ["heroi 0,1.4 treme", "ghast 0,-4 h3"], "coracoes": 2},
+    {"fala": "E se o Nether já foi o mundo *normal*?", "lugar": "nether", "camera": "geral>perto", "atores": ["heroi 0,0"]},
+    {"fala": "Até que, um dia, começou a *chover*...", "lugar": "campo", "camera": "baixo", "atores": ["heroi 0,0"], "efeitos": ["lava"], "coracoes": 10}
+  ]
+}

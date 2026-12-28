@@ -1,0 +1,20 @@
+{
+  "titulo": "E se um NOOB virasse DONO do Roblox por um dia?",
+  "descricao": "Primeira ordem: tudo grátis. O que pode dar errado?",
+  "hashtags": ["shorts", "roblox", "animacao"],
+  "jogo": "roblox",
+  "cenas": [
+    {"fala": "E se um *noob* virasse dono do Roblox por um dia?", "lugar": "vazio", "camera": "geral>perto", "atores": ["noob 0,-.1 senta sorrisao h1.35"], "objetos": ["cadeira 0,-.2"]},
+    {"fala": "Primeira ordem: *tudo grátis*.", "lugar": "rua", "camera": "medio:o1>geral", "atores": ["noob -1.4,0 aponta feliz g50"], "objetos": ["tela 1,-.6 \"TUDO GRÁTIS\" #000000 surge"], "efeitos": ["confete"]},
+    {"fala": "O servidor quase *explodiu*.", "lugar": "rua", "camera": "geral", "atores": ["bia -1.8,0 corre feliz >0,1", "bacon 0,-.8 corre feliz >2,.4", "rico 1.8,0 choro"], "efeitos": ["glitch"]},
+    {"fala": "Segunda ordem: todo mundo usa a *minha* skin.", "lugar": "escola", "camera": "geral", "atores": ["noob -1.9,.6 surge feliz", "noob 0,0 surge feliz @.2", "noob 1.9,.6 surge feliz @.4"]},
+    {"fala": "Terceira: todo obby agora tem *uma* fase só.", "lugar": "obby", "camera": "geral>perto", "atores": ["noob 0,0 comemora feliz"], "objetos": ["trofeu 1.4,-.3"], "efeitos": ["confete"]},
+    {"fala": "Uma hora depois, ninguém estava se *divertindo*.", "lugar": "parque", "camera": "geral>perto:2", "atores": ["bia -1.8,0 senta serio", "bacon 0,-.4 senta serio", "aluno 1.8,0 senta serio"]},
+    {"fala": "Ficou fácil *demais*.", "lugar": "parque", "camera": "perto", "atores": ["bia 0,0 serio"]},
+    {"fala": "O noob tinha tudo. E ninguém para jogar com ele.", "lugar": "vazio", "camera": "alto>perto", "atores": ["noob 0,0 triste"]},
+    {"fala": "Então ele viu o último botão: *desfazer*.", "lugar": "vazio", "camera": "geral>perto:o1", "atores": ["noob -1.3,.2 serio g60"], "objetos": ["botao 1,0 \"DESFAZER TUDO\""]},
+    {"fala": "E *apertou*.", "lugar": "vazio", "camera": "medio", "atores": ["noob -.4,0 aponta feliz g90"], "objetos": ["botao 1,0"], "efeitos": ["branco"]},
+    {"fala": "Ele voltou para a fase um. Mas voltou *rindo*.", "lugar": "obby", "camera": "geral>perto", "atores": ["noob -.9,0 comemora feliz", "bacon 1,0 pula feliz"], "objetos": ["placa 0,-2 \"FASE 1\""]},
+    {"fala": "E a cadeira ficou vazia. Quem senta *agora*?", "lugar": "vazio", "camera": "geral>medio:o1", "objetos": ["cadeira 0,0"]}
+  ]
+}
