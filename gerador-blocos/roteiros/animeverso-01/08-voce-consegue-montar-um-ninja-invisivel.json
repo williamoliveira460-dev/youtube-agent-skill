@@ -1,0 +1,19 @@
+{
+ "titulo": "Você consegue montar um NINJA INVISÍVEL?",
+ "descricao": "Por que uma pessoa totalmente invisível não enxergaria nada.",
+ "hashtags": ["ninja", "ciencia", "curiosidades", "animacao"],
+ "jogo": "animeverso",
+ "filme": "ninja",
+ "cenas": [
+  {"fala": "Você consegue montar um *ninja* *invisível*?", "sons": [], "lugar": "vila"},
+  {"fala": "Começa pela pele. Esquece o camaleão. Pega a da *sépia*, que muda de cor em menos de um segundo.", "sons": [], "lugar": "vila"},
+  {"fala": "Nos pés, *lagartixa*. São milhões de pelinhos minúsculos que grudam até no vidro.", "sons": [], "lugar": "vila"},
+  {"fala": "Na capa, pena de *coruja*. A borda dela quebra o vento, e o voo quase não faz barulho.", "sons": [], "lugar": "vila"},
+  {"fala": "Ninguém *vê*, ninguém *ouve*, ninguém alcança.", "sons": [], "lugar": "vila"},
+  {"fala": "Agora aperta o último botão: invisível de *verdade*.", "sons": [], "lugar": "vila"},
+  {"fala": "E ele bate na *parede*. Porque ficou *cego*.", "sons": [], "lugar": "vila"},
+  {"fala": "Pra enxergar, o olho precisa *segurar* a luz. Se ela passa direto por você, você não vê *nada*.", "sons": [], "lugar": "vila"},
+  {"fala": "Então, se for noite e você vir dois *olhos* flutuando... é *ele*.", "sons": [], "lugar": "vila"},
+  {"fala": "E você: invisível e *cego*, ou visível e *enxergando*?", "sons": [], "lugar": "vila"}
+ ]
+}
