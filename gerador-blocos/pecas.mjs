@@ -91,7 +91,19 @@ export const OBJETOS = {
   diamante: N(g => { box(g, 1, 1, 1, mt(pixel(8, (c, p) => { p(0, 0, '#7d7d7d', 8, 8); for (const [x, y] of [[1, 1], [2, 2], [5, 1], [6, 4], [2, 5], [4, 6], [5, 5]]) p(x, y, '#4ff0e6', 2, 1) })), 0, .5, 0) }),
   livro: N(g => { box(g, .9, .15, 1.2, '#7a2fd0', 0, .1, 0); box(g, .8, .12, 1.1, '#fff', .04, .2, 0); box(g, .9, .08, 1.2, '#7a2fd0', 0, .3, 0) }),
   moeda: N(g => { const k = new T.Mesh(new T.CylinderGeometry(.8, .8, .2, 6), M('#ffcf2e')); k.rotation.x = Math.PI / 2; k.position.y = 1; k.castShadow = true; g.add(k); box(g, .45, .45, .26, '#d89a10', 0, 1, 0) }),
-  trofeu: N(g => { box(g, .8, .3, .8, '#444', 0, .15, 0); box(g, .25, .6, .25, '#ffd23f', 0, .6, 0); box(g, .9, .8, .7, '#ffd23f', 0, 1.2, 0); for (const s of [-1, 1]) box(g, .15, .5, .15, '#ffd23f', s * .6, 1.25, 0) }),
+  trofeu: N(g => {
+    const o = new T.MeshStandardMaterial({ color: '#ffc929', metalness: .35, roughness: .35, emissive: '#7a4a00', emissiveIntensity: .35 });
+    const m = (geo, y, x = 0, z = 0) => { const k = new T.Mesh(geo, o); k.position.set(x, y, z); k.castShadow = true; g.add(k); return k };
+    box(g, .8, .22, .8, '#3a3a44', 0, .11, 0); box(g, .6, .14, .6, '#55555f', 0, .29, 0);
+    m(new T.CylinderGeometry(.09, .2, .4, 20), .54);
+    m(new T.CylinderGeometry(.52, .16, .72, 28), 1.08); m(new T.TorusGeometry(.52, .05, 10, 28), 1.44).rotation.x = Math.PI / 2;
+    for (const s of [-1, 1]) m(new T.TorusGeometry(.22, .055, 10, 22), 1.18, s * .56);
+  }),
+  gema: N(g => {
+    const o = new T.MeshStandardMaterial({ color: '#4ff0e6', flatShading: true, roughness: .15, metalness: .1, emissive: '#0c8f9a', emissiveIntensity: .45 });
+    const a = new T.Mesh(new T.CylinderGeometry(.28, .48, .22, 8), o), b = new T.Mesh(new T.ConeGeometry(.48, .6, 8), o);
+    a.position.y = .75; b.position.y = .34; b.rotation.x = Math.PI; for (const k of [a, b]) { k.castShadow = true; g.add(k) }
+  }),
   ilha: N(g => { for (let y = 0; y < 4; y++) { const r = 5 - y * 1.3; box(g, r * 2, 1, r * 2, y ? '#cfcf95' : '#e6e6a8', 0, -y, 0) } for (const [x, z] of [[-3, 1], [2, -2], [3, 2]]) box(g, 1, 4, 1, '#2a1f40', x, 2.4, z) }),
   abrigo: N(g => { for (let y = 0; y < 3; y++) for (let x = -2; x <= 2; x++) for (const z of [-2, -1, 0, 1]) if (Math.abs(x) === 2 || z === -2) box(g, 1, 1, 1, '#2b2142', x, y + .5, z); box(g, 5, 1, 4, '#2b2142', 0, 3.5, -.5) }),
   berco: N(g => { box(g, 1.4, .2, 1, '#fff', 0, .4, 0); for (let i = 0; i < 6; i++) for (const s of [-1, 1]) box(g, .08, .7, .08, '#ffd3e6', -.65 + i * .26, .6, s * .48) }),

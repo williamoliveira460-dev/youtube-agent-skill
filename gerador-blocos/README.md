@@ -70,7 +70,7 @@ O vídeo sai em `saida/NOME/`. No fim, o programa mostra o título e a descriç�
 |---|---|
 | Avatares (estilo Roblox) | leo, noob, bia, bacon, rico, aluno, prof, diretor, dino, bebe, policial, vizinha, leo27 (o leo do futuro) |
 | Personagens de blocos | heroi, steve, sombra, zumbi, esqueleto, aldeao, golem, creeper, vaca, porco, galinha, abelha, phantom, dragao, ghast |
-| Objetos | arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama, ovo, cerca, lampiao, celular (texto TRAVA, HORAS, CERTO, CALENDARIO, RELOGIO ou ABRIR), dedo, etiqueta |
+| Objetos | arvore, casa, tocha, cama, bau, portal, placa, botao, cadeira, cacto, flor, mesa, porta, vidro, bloco, diamante, gema, livro, moeda, trofeu, ilha, abrigo, berco, sofa, tela, tnt, pocao, fogo, bolo, carrinho, interroga, exclama, ovo, cerca, lampiao, celular (texto TRAVA, HORAS, CERTO, CALENDARIO, RELOGIO ou ABRIR), dedo, etiqueta |
 | Lugares | rua, parque, escola, sala, quarto, corredor, obby, vazio, campo, vila, caverna, base, nether, fim, mapa |
 | Ações | parado, anda, corre, pula, acena, gira, treme, pisca, desmonta, cai, voa, danca, soca, senta, deita, chora, cresce, encolhe, some, surge, comemora, aponta, tomba, sobe, queima, flutua, quebra, dano, cospe (só o dragão: fogo pela boca), vira (de costas para a frente) |
 | Rostos (só avatares) | feliz, triste, bravo, susto, sorrisao, choro, serio, desconfiado, dormindo, apaixonado |
