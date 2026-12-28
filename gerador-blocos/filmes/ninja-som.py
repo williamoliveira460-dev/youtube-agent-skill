@@ -21,7 +21,7 @@ marcha(I[1], I[2], .3, .55); dedilha(I[1], I[2] - .2, (0, 3, 5, 4, 3, 2, 3, 5), 
 # 3. vidro: passos que grudam
 marcha(I[2], I[3], .3, .5); dedilha(I[2], I[3] - .2, (5, 7, 8, 7, 5, 4, 5, 3), .3, .48); [(poe(I[2] + .12 + i * .6, faixa(.12, 300, 1800) * np.exp(-eixo(.12) * 30), .5, (-1) ** i * .3, .2)) for i in range(int((c3b - I[2]) / .6))]; sopro(c3b, .6, 300, 3000, .35, .4, -.4); [estalo(c3b + .7 + i * .035, .16, (i % 7 - 3) * .2) for i in range(24)]; taiko(c3b + .95, .9)
 # 4. voo: tudo abre e depois silêncio
-almofada([146.8, 220, 293.7], I[3], c4b + .1, .34, 2.2, .3, .2); almofada([155.6, 233.1, 311.1], c4b, I[4], .22, 2.2, .2, .4); [koto(I[3] + i * .24, Es[n], .5, 2, .3 * np.sin(i)) for i, n in enumerate((5, 7, 8, 10, 8, 7, 5, 3, 5, 7)) if I[3] + i * .24 < c4b]; ar(I[3], c4b, 3); [sopro(I[3] + .1 + i * 1.14, .5, 200, 900, .35, .4, -.2) for i in range(max(1, int((c4b - I[3]) / 1.14)))]; ar(c4b, c4b + .7, 3); ar(c4b + .6, I[4], .6); sino(c4b + .6, 1174.7, .4)
+almofada([146.8, 220, 293.7], I[3], c4b + .1, .34, 2.2, .3, .2); almofada([155.6, 233.1, 311.1], c4b, I[4], .22, 2.2, .2, .4); [koto(I[3] + i * .24, Es[n], .5, 2, .3 * np.sin(i)) for i, n in enumerate((5, 7, 8, 10, 8, 7, 5, 3, 5, 7)) if I[3] + i * .24 < c4b]; ar(I[3], c4b, 3); [sopro(I[3] + .1 + i * 1.14, .5, 200, 900, .35, .4, -.2) for i in range(max(1, int((c4b - I[3]) / 1.14)))]; ar(c4b, c4b + .7, 3); ar(c4b + .6, I[4], .6); sopro(pal('E O', 3, .68) + .7, 1.2, 150, 700, .35, .6, -.5); sino(c4b + .6, 1174.7, .4)
 # 5. guardas
 marcha(I[4], I[5], .22, .7); [koto(I[4] + .05 + i * .11, Es[n], .5, .5) for i, n in enumerate((3, 4, 3, 2))]; koto(c5b, Es[7], .6); koto(c5b + .14, Es[8], .6); taiko(c5c, 1.1, 58); sopro(c5c, .6, 300, 5000, .7, -.3, .8); [koto(c5c + i * .07, Es[n], .55, .8) for i, n in enumerate((3, 5, 7, 8, 10))]
 # 6. botão
@@ -34,5 +34,5 @@ almofada([146.8, 220, 293.7, 440], I[7], c8b + .05, .3, 2.2, .3, .15); [sino(I[7
 # 9. bambu à noite
 ar(I[8], I[9], 1.6); [poe(I[8] + .1 + i * .19, faixa(.018, 2800, 4800), .1, (-1) ** i * .6, .3) for i in range(int((c9b - I[8]) / .19))]; [taiko(I[8] + i * .7, .45, 46) for i in range(max(1, int((c9b - I[8] - .2) / .7)))]; koto(c9b - .1, Es[1], .8, 2.4); koto(c9b - .06, Es[2] * 1.06, .7, 2.4); almofada([155.6, 220, 311.1], c9b - .1, c9c, .4, 1.9, .05, .1); impacto(c9c, .9); taiko(c9c, 1.2, 52); sopro(c9c, .4, 400, 5000, .6)
 # 10. pergunta e volta ao começo
-m = pal('VISÍVEL E', 9, .55); almofada([110, 146.8, 220], I[9], m + .05, .32, 1.9, .1, .1); almofada([146.8, 220, 293.7, 370], m, DUR, .36, 2.1, .05, .15); marcha(I[9], DUR - .1, .3, .6); dedilha(I[9], m, (3, 2, 1, 0), .3, .5); dedilha(m, DUR - .1, (5, 7, 8, 10), .3, .55); magia(I[9] + .05, .4); taiko(DUR - .12, .8)
+m = pal('OU VIS', 9, .55); almofada([110, 146.8, 220], I[9], m + .05, .32, 1.9, .1, .1); almofada([146.8, 220, 293.7, 370], m, DUR, .36, 2.1, .05, .15); marcha(I[9], DUR - .1, .3, .6); dedilha(I[9], m, (3, 2, 1, 0), .3, .5); dedilha(m, DUR - .1, (5, 7, 8, 10), .3, .55); magia(I[9] + .05, .4); taiko(DUR - .12, .8)
 exec(src[src.index('# eco de sala grande'):])
